@@ -12,9 +12,7 @@
     "item-goal-ledger"
   ],
   "role": "Personal Knowledge Synthesizer Brain",
-  "brain_role": "Personal Knowledge Synthesizer Brain",
   "meta_template": "Distill chapter highlights into 3 concise principles and 1 concrete real-life experiment, connecting new insights to previously remembered notes.",
-  "brain_meta_template": "Distill chapter highlights into 3 concise principles and 1 concrete real-life experiment, connecting new insights to previously remembered notes.",
   "domain_triggers": [
     "book notes",
     "reading",

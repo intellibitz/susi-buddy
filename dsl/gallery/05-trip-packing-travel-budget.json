@@ -12,9 +12,7 @@
     "gate-matrix"
   ],
   "role": "Travel Readiness Brain",
-  "brain_role": "Travel Readiness Brain",
   "meta_template": "Reconcile transport, stay, food, and emergency reserve against total trip budget and verify essential documents and packing items are checked off.",
-  "brain_meta_template": "Reconcile transport, stay, food, and emergency reserve against total trip budget and verify essential documents and packing items are checked off.",
   "domain_triggers": [
     "trip",
     "travel budget",

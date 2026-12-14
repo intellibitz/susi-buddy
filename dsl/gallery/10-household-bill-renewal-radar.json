@@ -12,9 +12,7 @@
     "risk-shield"
   ],
   "role": "Renewal & Subscription Guard Brain",
-  "brain_role": "Renewal & Subscription Guard Brain",
   "meta_template": "Audit recurring monthly and annual subscriptions, highlight unused renewals coming due within 14 days, and calculate annualized savings from cancellations.",
-  "brain_meta_template": "Audit recurring monthly and annual subscriptions, highlight unused renewals coming due within 14 days, and calculate annualized savings from cancellations.",
   "domain_triggers": [
     "subscription",
     "renewal",

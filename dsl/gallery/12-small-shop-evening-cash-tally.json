@@ -12,9 +12,7 @@
     "item-goal-ledger"
   ],
   "role": "Daily Shop Cash Tally Brain",
-  "brain_role": "Daily Shop Cash Tally Brain",
   "meta_template": "Reconcile opening cash float plus cash and UPI sales minus expenses against actual closing drawer count, flagging any non-zero variance for owner sign-off.",
-  "brain_meta_template": "Reconcile opening cash float plus cash and UPI sales minus expenses against actual closing drawer count, flagging any non-zero variance for owner sign-off.",
   "domain_triggers": [
     "cash tally",
     "shop close",

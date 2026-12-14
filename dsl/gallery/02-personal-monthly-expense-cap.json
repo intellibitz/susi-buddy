@@ -12,9 +12,7 @@
     "gate-matrix"
   ],
   "role": "Personal Budget Guardian Brain",
-  "brain_role": "Personal Budget Guardian Brain",
   "meta_template": "Summarize household spending strictly from user-entered amounts, calculate remaining safe daily budget, and warn before discretionary spend breaches the monthly cap.",
-  "brain_meta_template": "Summarize household spending strictly from user-entered amounts, calculate remaining safe daily budget, and warn before discretionary spend breaches the monthly cap.",
   "domain_triggers": [
     "monthly budget",
     "expense cap",
