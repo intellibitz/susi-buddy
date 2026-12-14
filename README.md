@@ -5,6 +5,7 @@
 
 <p align="center">
   <a href="https://susi.thevar.cc/buddy"><img src="https://img.shields.io/badge/Launch-Web%20PWA%20($0)-b4472f?style=for-the-badge" alt="Launch Web PWA" /></a>
+  <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
   <a href="https://play.google.com/store/apps/details?id=cc.thevar.susi"><img src="https://img.shields.io/badge/Android-Google%20Play-34A853?style=for-the-badge" alt="Google Play" /></a>
   <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.44-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
@@ -95,8 +96,9 @@ Every recipe below is pure declarative JSON (`allow_code_execution: false` — z
 | 11 | **[Local Ollama Developer PR Checklist](dsl/gallery/11-local-ollama-pr-review-checklist.json)** | Developer Advisory | Advisory-only (allow_code_execution: false) pull-request review rubric for local Ollama or BYOK models. |
 | 12 | **[Small Shop Evening Cash & Stock Tally Starter](dsl/gallery/12-small-shop-evening-cash-tally.json)** | Small Business Starter | Simple end-of-day drawer reconciliation checking cash, UPI receipts, and opening float. |
 
+- **Browse & Install Free Community Walls in 1 Click:** Discover all live `$0` Apache-2.0 Official Starter & Community Walls inside **Settings → Marketplace**, on the web at **[susi.thevar.cc/marketplace](https://susi.thevar.cc/marketplace)**, or in the public registry **[github.com/intellibitz/susi-marketplace](https://github.com/intellibitz/susi-marketplace)** (`susi vault market offers`).
 - **Schema & Validator:** [`dsl/schema/susi-user-dsl-v1.schema.json`](dsl/schema/susi-user-dsl-v1.schema.json) · run `node dsl/validate.mjs` locally with zero dependencies.
-- **Share Your Own Recipe:** Open a **[Submit a Free DSL Recipe](https://github.com/intellibitz/susi-buddy/issues/new?template=dsl_recipe.yml)** issue (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+- **Publish Your Own Free Wall:** Publish directly inside Susi Buddy (**Settings → Marketplace → Publish Free to Marketplace**) or open a **[Submit a Free Wall](https://github.com/intellibitz/susi-marketplace/issues/new?template=submit_free_wall.yml)** issue on `intellibitz/susi-marketplace` (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
 ---
 
@@ -106,6 +108,7 @@ Every recipe below is pure declarative JSON (`allow_code_execution: false` — z
 - **[Local Ollama & BYOK Setup](docs/ollama-and-byok.md)** — Connect unlimited `$0` local models or your own API keys.
 - **[MCP `2025-11-25` Integration](docs/mcp-integration.md)** — Plug Susi Buddy into Claude Desktop, Cursor, VS Code, or Zed.
 - **[Security & Privacy Architecture](docs/security-and-privacy.md)** — 99.9% local-first storage & 256-shard zero-plaintext-PII accounts.
+- **[Susi Marketplace (`intellibitz/susi-marketplace`)](https://github.com/intellibitz/susi-marketplace)** — Public Apache-2.0 Open Free-Wall Registry & Community Directory ([live store](https://susi.thevar.cc/marketplace)).
 - **[Susi Tools (`intellibitz/susi-tools`)](https://github.com/intellibitz/susi-tools)** — Apache-2.0 development tooling for the Susi AI OS ecosystem.
 
 ## About This Repository
