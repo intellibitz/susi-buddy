@@ -1,0 +1,18 @@
+name: Regional Language & Translation Polish
+description: Suggest a translation improvement for Susi Buddy's local native language support.
+labels: ["localization"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language / Region
+      placeholder: "e.g. Tamil (IN-TN), Hindi (IN-DL), Japanese (JP)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Screen & suggested wording
+      placeholder: Paste the current label and your clearer native wording.
+    validations:
+      required: true

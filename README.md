@@ -1,0 +1,112 @@
+<p align="center">
+  <strong>Susi Buddy Free (<code>$0</code>)</strong><br/>
+  Zero-config personal AI assistant &amp; pluggable Smart Wall across Windows, Linux, macOS, Android, iOS &amp; Web.
+</p>
+
+<p align="center">
+  <a href="https://susi.thevar.cc/buddy"><img src="https://img.shields.io/badge/Launch-Web%20PWA%20($0)-b4472f?style=for-the-badge" alt="Launch Web PWA" /></a>
+  <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
+  <a href="https://play.google.com/store/apps/details?id=cc.thevar.susi"><img src="https://img.shields.io/badge/Android-Google%20Play-34A853?style=for-the-badge" alt="Google Play" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.44-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
+</p>
+
+---
+
+## Why Susi Buddy?
+
+Most AI tools force you to configure models, pay before trying, re-explain your context every session, and store your private chats in someone else's cloud. **Susi Buddy Free (`$0`)** fixes that out of the box:
+
+- **One Single App Per OS — Never Download a Second App:** Start free with **Susi Buddy Free (`$0`)** and zero sign-in. Optional specialized Walls (**Buddy+**, **Buddy-Work**, **Buddy-Finance**, **Buddy-ERP**, **Buddy-Logistics**, **Buddy-GST**) unlock inside **Settings → Marketplace** as you need them.
+- **Zero-Config, Day-1 Intelligence:** Personal memory, searchable & auto-categorized **Saved Chats**, 24-hour smart response caching, verifiable **Smart ROI & Savings**, and a `$0` local **Proactive Pulse** work automatically from turn one.
+- **99.9% Local-First (`$0` User Storage):** Your chats, notes, reminders, cache, and custom DSL recipes stay on **your** device — never mined or paywalled.
+- **Regional Native Languages:** Auto-detects your region and speaks your local native language alongside sticky `English` in Settings (e.g., 100% Tamil + English in Tamil Nadu).
+- **Ecosystem OR Bring Your Own Brain (BYOK / Local Ollama):** Start immediately with complimentary Starter AI answers, or plug in **local Ollama (`$0`)** or your own OpenAI / Anthropic / Gemini / DeepSeek / Groq / OpenRouter key with automatic self-healing failover.
+- **Goals → Embedded-Brain DSL Bricks → Approval-Verified Results:** Import free Apache-2.0 declarative recipes from our Open DSL Gallery (`allow_code_execution: false`) or synthesize new ones in plain language.
+
+---
+
+## Install Susi Buddy Free (`$0`)
+
+| Platform | Fast Install / Store | Direct Signed Release (`SHA-256` + Ed25519 `.sig`) |
+| :--- | :--- | :--- |
+| **Web (Instant PWA)** | **[Launch susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** *(zero install, zero sign-in)* | [Web PWA `.zip`](https://github.com/intellibitz/susi-buddy/releases) |
+| **Windows (`x86_64`)** | `winget install 9N15QG4VQV09` *(Microsoft Store)* or<br/>`scoop bucket add susi https://github.com/intellibitz/susi-buddy`<br/>`scoop install susi-buddy` | [Microsoft Store](https://apps.microsoft.com/detail/9N15QG4VQV09) · [Portable `.zip` & `.msix`](https://github.com/intellibitz/susi-buddy/releases) |
+| **Linux (`x86_64`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh` *(glibc 2.34+)* | [Signed `.tar.gz` + `.deb`/`.rpm`](https://github.com/intellibitz/susi-buddy/releases) |
+| **Android (`arm64-v8a`)** | **[Google Play (`cc.thevar.susi`)](https://play.google.com/store/apps/details?id=cc.thevar.susi)** | [Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases) *(adds opt-in Call & SMS spam shield)* |
+| **macOS & iOS** | Native Apple Silicon/Intel & SwiftUI iOS releases publish automatically on the next Apple release cut (Homebrew Cask tap included when signed macOS builds land). | Track updates in [Releases](https://github.com/intellibitz/susi-buddy/releases) |
+
+Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC-SIGNING-KEYS.md`](PUBLIC-SIGNING-KEYS.md) for offline verification.
+
+---
+
+## Visual Tour (Windows, Android 15 & Web — English & Native Local Languages)
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="assets/windows-buddy-en.png" alt="Susi Buddy Free on Windows (English)" /><br/>
+      <sub><strong>Windows Native GUI (English):</strong> Clean 2-tab Buddy &amp; Settings shell, zero clutter.</sub>
+    </td>
+    <td width="50%">
+      <img src="assets/windows-buddy-tamil.png" alt="Susi Buddy Free on Windows (Tamil)" /><br/>
+      <sub><strong>Windows Native GUI (Chennai Auto-Geo Tamil):</strong> 100% native regional language UI.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%">
+      <img src="assets/android-buddy-chat.png" alt="Susi Buddy Free on Android 15" /><br/>
+      <sub><strong>Android 15 (Material You):</strong> Instant <code>$0</code> local reminders + Starter AI replies.</sub>
+    </td>
+    <td width="33%">
+      <img src="assets/android-saved-chats.png" alt="Android 15 High-Contrast Saved Chats" /><br/>
+      <sub><strong>Auto-Organized Saved Chats:</strong> Instant topic filters, search, pin, archive &amp; delete.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="60%">
+      <img src="assets/web-desktop-buddy.png" alt="Susi Buddy Web PWA Desktop" /><br/>
+      <sub><strong>Web PWA (Desktop):</strong> Approval-verified Goal Results &amp; Proactive Pulse.</sub>
+    </td>
+    <td width="40%">
+      <img src="assets/web-mobile-tamil.png" alt="Susi Buddy Web PWA Mobile Tamil" /><br/>
+      <sub><strong>Web PWA (Mobile Tamil):</strong> Full Tamil Goal Approval actions, zero overflow.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Open `susi.user-dsl/v1` Starter Gallery (Apache-2.0 · `$0` Local & BYOK)
+
+Every recipe below is pure declarative JSON (`allow_code_execution: false` — zero scripts, zero code generation) and runs in **1 click** inside **Susi Buddy Free** across Desktop, Android, iOS, and Web (**Settings → Marketplace → Your Custom Bricks & Walls → Import DSL JSON**):
+
+| # | Starter Recipe | Domain | What It Automates & Verifies |
+| :--- | :--- | :--- | :--- |
+| 01 | **[Daily Focus & Habit Coach](dsl/gallery/01-daily-focus-habit-coach.json)** | Personal | Plans realistic daily deep-work blocks and scores daily completion without overwhelm. |
+| 02 | **[Personal Monthly Expense Cap](dsl/gallery/02-personal-monthly-expense-cap.json)** | Personal Finance | Tracks everyday household spending against your monthly budget and flags overspend early. |
+| 03 | **[Exam & Study Sprint Planner](dsl/gallery/03-exam-study-sprint-planner.json)** | Education | Organizes syllabus chapters, active recall sessions, and mock-test readiness before exam day. |
+| 04 | **[Home Pantry & Grocery Budget](dsl/gallery/04-home-pantry-grocery-budget.json)** | Home | Builds zero-waste weekly grocery lists and checks basket totals against your weekly food budget. |
+| 05 | **[Trip Packing & Travel Budget Check](dsl/gallery/05-trip-packing-travel-budget.json)** | Travel | Verifies flights, lodging, daily spend buffer, and essential packing readiness before departure. |
+| 06 | **[Freelance Time & Follow-Up Tracker](dsl/gallery/06-freelance-time-followup-tracker.json)** | Independent Work | Tracks billable hours, effective hourly rate, and polite client follow-ups for solo freelancers. |
+| 07 | **[Meeting Action-Item & Decision Log](dsl/gallery/07-meeting-action-item-log.json)** | Productivity | Turns messy meeting notes into crisp decisions, single owners, due dates, and follow-up checks. |
+| 08 | **[Reading & Book Notes Synthesizer](dsl/gallery/08-reading-book-notes-synthesizer.json)** | Learning | Captures key takeaways, actionable mental models, and reading progress across books and articles. |
+| 09 | **[Fitness & Hydration Streak Ledger](dsl/gallery/09-fitness-hydration-streak-ledger.json)** | Wellness | Tracks weekly workout consistency, daily steps, and hydration habits purely on your device. |
+| 10 | **[Household Bill & Renewal Radar](dsl/gallery/10-household-bill-renewal-radar.json)** | Home | Tracks recurring utilities, subscriptions, and insurance renewals so nothing auto-renews by surprise. |
+| 11 | **[Local Ollama Developer PR Checklist](dsl/gallery/11-local-ollama-pr-review-checklist.json)** | Developer Advisory | Advisory-only (allow_code_execution: false) pull-request review rubric for local Ollama or BYOK models. |
+| 12 | **[Small Shop Evening Cash & Stock Tally Starter](dsl/gallery/12-small-shop-evening-cash-tally.json)** | Small Business Starter | Simple end-of-day drawer reconciliation checking cash, UPI receipts, and opening float. |
+
+- **Schema & Validator:** [`dsl/schema/susi-user-dsl-v1.schema.json`](dsl/schema/susi-user-dsl-v1.schema.json) · run `node dsl/validate.mjs` locally with zero dependencies.
+- **Share Your Own Recipe:** Open a **[Submit a Free DSL Recipe](https://github.com/intellibitz/susi-buddy/issues/new?template=dsl_recipe.yml)** issue (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+
+---
+
+## Guides, Privacy & Ecosystem
+
+- **[Quickstart Guide](docs/quickstart.md)** — Install, chat, and import your first DSL recipe in 60 seconds.
+- **[Local Ollama & BYOK Setup](docs/ollama-and-byok.md)** — Connect unlimited `$0` local models or your own API keys.
+- **[MCP `2025-11-25` Integration](docs/mcp-integration.md)** — Plug Susi Buddy into Claude Desktop, Cursor, VS Code, or Zed.
+- **[Security & Privacy Architecture](docs/security-and-privacy.md)** — 99.9% local-first storage & 256-shard zero-plaintext-PII accounts.
+- **[Susi Tools (`intellibitz/susi-tools`)](https://github.com/intellibitz/susi-tools)** — Apache-2.0 development tooling for the Susi AI OS ecosystem.
+
+## About This Repository
+This public repository is the official storefront, signed release hub, developer package-manager tap (`Scoop` / `WinGet`), and Apache-2.0 Open DSL Community Gallery for **Susi Buddy Free (`$0`)**. Susi Buddy's 6-OS runtime engine and commercial Marketplace Walls (`Buddy+`, `Buddy-Work`, `Buddy-Finance`, `Buddy-ERP`, etc.) are proprietary commercial software maintained privately by **Saradha Automobiles (division IntelliBitz)**. See [`LICENSE`](LICENSE) and [`TRADEMARK.md`](TRADEMARK.md).

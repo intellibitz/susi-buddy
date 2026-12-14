@@ -1,0 +1,20 @@
+name: Feature Request
+description: Suggest a capability or UX improvement for Susi Buddy.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What user goal should Susi Buddy solve?
+      placeholder: Describe the everyday problem or workflow you want Susi Buddy to handle effortlessly.
+    validations:
+      required: true
+  - type: dropdown
+    id: platforms
+    attributes:
+      label: Target Platform(s)
+      options:
+        - All 6 Platforms (Windows, Linux, macOS, Android, iOS, Web)
+        - Mobile (Android & iOS)
+        - Desktop (Windows, Linux, macOS)
+        - Web PWA

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Launch Susi Buddy Free (Web PWA)
+    url: https://susi.thevar.cc/buddy
+    about: Try Susi Buddy Free ($0, zero sign-in) instantly in your browser.
+  - name: Community Discussions & Ideas
+    url: https://github.com/intellibitz/susi-buddy/discussions
+    about: Ask questions, share BYOK/Ollama setups, and discuss DSL Wall workflows.

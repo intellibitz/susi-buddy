@@ -1,0 +1,26 @@
+name: Submit a Free DSL Recipe
+description: Share an Apache-2.0 declarative susi.user-dsl/v1 recipe for the Open DSL Gallery.
+labels: ["dsl-recipe"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Recipe Title
+      placeholder: "e.g. Weekly Meal Prep & Grocery Budget"
+    validations:
+      required: true
+  - type: textarea
+    id: json
+    attributes:
+      label: Validated susi.user-dsl/v1 JSON
+      description: Must pass `node dsl/validate.mjs` with `allow_code_execution: false` and zero PII/secrets.
+      render: json
+    validations:
+      required: true
+  - type: checkboxes
+    id: license
+    attributes:
+      label: Contribution Agreement
+      options:
+        - label: I confirm this recipe is my original work and licensed under Apache-2.0 with `allow_code_execution: false`.
+          required: true

@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report a bug in Susi Buddy across Windows, Linux, macOS, Android, iOS, or Web.
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows (Microsoft Store / MSIX)
+        - Windows (Scoop / Portable ZIP)
+        - Linux (x86_64)
+        - Android (Google Play)
+        - Android (Direct Signed APK)
+        - Web PWA (susi.thevar.cc/buddy)
+        - macOS / iOS
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version
+      placeholder: "e.g. 3.18.44"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened & steps to reproduce
+      placeholder: Describe what you tried and what you expected to see.
+    validations:
+      required: true
