@@ -20,7 +20,7 @@ body:
     id: version
     attributes:
       label: App Version
-      placeholder: "e.g. 3.18.44"
+      placeholder: "e.g. 3.18.45"
     validations:
       required: true
   - type: textarea
