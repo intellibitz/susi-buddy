@@ -15,8 +15,6 @@ NestedInstallerType: portable
 NestedInstallerFiles:
   - RelativeFilePath: susi-agent-vault-3.18.44-windows-x86_64\bin\susi-wall.exe
     PortableCommandAlias: susi-buddy
-  - RelativeFilePath: susi-agent-vault-3.18.44-windows-x86_64\bin\susi.exe
-    PortableCommandAlias: susi
 Installers:
   - Architecture: x64
     InstallerUrl: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.44/susi-agent-vault-3.18.44-windows-x86_64.zip

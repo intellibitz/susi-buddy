@@ -31,7 +31,7 @@
     },
     {
       "target": "linux-x86_64",
-      "label": "Linux x86_64 (.tar.gz + .deb/.rpm)",
+      "label": "Linux x86_64 (Signed .tar.gz)",
       "version": "3.18.44",
       "name": "susi-agent-vault-3.18.44-linux-x86_64.tar.gz",
       "bytes": 25564131,
