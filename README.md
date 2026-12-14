@@ -7,7 +7,7 @@
   <a href="https://susi.thevar.cc/buddy"><img src="https://img.shields.io/badge/Launch-Web%20PWA%20($0)-b4472f?style=for-the-badge" alt="Launch Web PWA" /></a>
   <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
-  <a href="https://play.google.com/store/apps/details?id=cc.thevar.susi"><img src="https://img.shields.io/badge/Android-Google%20Play-34A853?style=for-the-badge" alt="Google Play" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Android-Direct%20Signed%20APK-34A853?style=for-the-badge" alt="Android Direct Signed APK" /></a>
   <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.44-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
@@ -30,10 +30,10 @@ Most AI tools force you to configure models, pay before trying, re-explain your 
 
 | Platform | Fast Install / Store | Direct Signed Release (`SHA-256` + Ed25519 `.sig`) |
 | :--- | :--- | :--- |
-| **Web (Instant PWA)** | **[Launch susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** *(zero install, zero sign-in)* | [Web PWA `.zip`](https://github.com/intellibitz/susi-buddy/releases) |
-| **Windows (`x86_64`)** | `winget install 9N15QG4VQV09` *(Microsoft Store)* or<br/>`scoop bucket add susi https://github.com/intellibitz/susi-buddy`<br/>`scoop install susi-buddy` | [Microsoft Store](https://apps.microsoft.com/detail/9N15QG4VQV09) · [Portable `.zip` & `.msix`](https://github.com/intellibitz/susi-buddy/releases) |
-| **Linux (`x86_64`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh` *(glibc 2.34+)* | [Signed `.tar.gz` + `.deb`/`.rpm`](https://github.com/intellibitz/susi-buddy/releases) |
-| **Android (`arm64-v8a`)** | **[Google Play (`cc.thevar.susi`)](https://play.google.com/store/apps/details?id=cc.thevar.susi)** | [Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases) *(adds opt-in Call & SMS spam shield)* |
+| **Web (Instant PWA)** | **[Launch susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** *(zero install, zero sign-in)* | Installable directly from **[susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** |
+| **Windows (`x86_64`)** | `winget install 9N15QG4VQV09` *(Microsoft Store)* or<br/>`scoop bucket add susi https://github.com/intellibitz/susi-buddy`<br/>`scoop install susi-buddy` | [Microsoft Store](https://apps.microsoft.com/detail/9N15QG4VQV09) · [Portable `.zip`](https://github.com/intellibitz/susi-buddy/releases) |
+| **Linux (`x86_64`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh` *(rootless installer, glibc 2.34+)* | [Signed `.tar.gz`](https://github.com/intellibitz/susi-buddy/releases) *(with rootless installer)* |
+| **Android (`arm64-v8a`)** | Google Play (`cc.thevar.susi`) — *Internal Testing / Coming Soon* | **[Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases)** *(ready today; adds opt-in Call & SMS spam shield)* |
 | **macOS & iOS** | Native Apple Silicon/Intel & SwiftUI iOS releases publish automatically on the next Apple release cut (Homebrew Cask tap included when signed macOS builds land). | Track updates in [Releases](https://github.com/intellibitz/susi-buddy/releases) |
 
 Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC-SIGNING-KEYS.md`](PUBLIC-SIGNING-KEYS.md) for offline verification.
@@ -54,11 +54,11 @@ Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC
     </td>
   </tr>
   <tr>
-    <td width="33%">
+    <td width="50%">
       <img src="assets/android-buddy-chat.png" alt="Susi Buddy Free on Android 15" /><br/>
       <sub><strong>Android 15 (Material You):</strong> Instant <code>$0</code> local reminders + Starter AI replies.</sub>
     </td>
-    <td width="33%">
+    <td width="50%">
       <img src="assets/android-saved-chats.png" alt="Android 15 High-Contrast Saved Chats" /><br/>
       <sub><strong>Auto-Organized Saved Chats:</strong> Instant topic filters, search, pin, archive &amp; delete.</sub>
     </td>
@@ -66,11 +66,11 @@ Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC
   <tr>
     <td width="60%">
       <img src="assets/web-desktop-buddy.png" alt="Susi Buddy Web PWA Desktop" /><br/>
-      <sub><strong>Web PWA (Desktop):</strong> Approval-verified Goal Results &amp; Proactive Pulse.</sub>
+      <sub><strong>Web PWA (Desktop):</strong> Approval-verified Goal Results &amp; zero-sign-in Starter AI chat.</sub>
     </td>
     <td width="40%">
       <img src="assets/web-mobile-tamil.png" alt="Susi Buddy Web PWA Mobile Tamil" /><br/>
-      <sub><strong>Web PWA (Mobile Tamil):</strong> Full Tamil Goal Approval actions, zero overflow.</sub>
+      <sub><strong>Web PWA (Mobile Tamil):</strong> Native Tamil UI &amp; Goal Approval actions on mobile.</sub>
     </td>
   </tr>
 </table>
@@ -79,7 +79,7 @@ Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC
 
 ## Open `susi.user-dsl/v1` Starter Gallery (Apache-2.0 · `$0` Local & BYOK)
 
-Every recipe below is pure declarative JSON (`allow_code_execution: false` — zero scripts, zero code generation) and runs in **1 click** inside **Susi Buddy Free** across Desktop, Android, iOS, and Web (**Settings → Marketplace → Your Custom Bricks & Walls → Import DSL JSON**):
+Every recipe below is pure declarative JSON (`allow_code_execution: false` — zero scripts, zero code generation) and runs in **1 click** inside **Susi Buddy Free** across Desktop, Android, iOS, and Web (**Settings → Marketplace → Your Custom Bricks & Walls** → **Import & Validate** on Web or **Import Recipe (`$0` Local)** on Desktop):
 
 | # | Starter Recipe | Domain | What It Automates & Verifies |
 | :--- | :--- | :--- | :--- |

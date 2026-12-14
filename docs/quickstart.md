@@ -16,7 +16,7 @@ Get running in under 60 seconds with **zero sign-in and zero API key configurati
   ```sh
   curl -fsSL https://susi.thevar.cc/install.sh | sh
   ```
-- **Android (`arm64-v8a`):** Install from [Google Play](https://play.google.com/store/apps/details?id=cc.thevar.susi) or download the signed 16-KB direct `.apk` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (direct APK adds full opt-in Call & SMS spam screening).
+- **Android (`arm64-v8a`):** Download the signed 16-KB direct `.apk` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (includes full opt-in Call & SMS spam screening). Google Play (`cc.thevar.susi`) is currently in **Internal Testing / Coming Soon**.
 
 ## 2. Ask Your First Goal
 Just type naturally in chat — no prompts to tune, no memory toggles to flip:
@@ -27,4 +27,4 @@ Just type naturally in chat — no prompts to tune, no memory toggles to flip:
 ## 3. Import Any Free Open DSL Recipe in 1 Click
 1. Copy any JSON file from [`dsl/gallery/`](../dsl/gallery/).
 2. In Susi Buddy, open **Settings → Marketplace → Your Custom Bricks & Walls**.
-3. Click **Import DSL JSON** (or **Import JSON** on Web), paste the recipe, and click **Import** — it activates immediately at `$0` local cost!
+3. Click **Import & Validate** on Web (or **Import Recipe (`$0` Local)** on Desktop), paste the recipe JSON, and confirm — it activates immediately at `$0` local cost!

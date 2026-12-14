@@ -10,10 +10,10 @@ Susi Buddy is engineered from Day 1 so **your personal life stays on your device
 Susi Buddy Free requires **no sign-in**. If you choose to create a free Sovereign Susi Account (email/password or 1-tap Google/Meta) to sync licences across devices:
 - Account profiles are sharded across **256 hash-sharded SQLite Durable Objects** with encrypted R2 disaster-recovery backups.
 - Every PII field is encrypted at rest with **AES-256-GCM** envelopes; lookups use **HMAC-SHA256 blind indexes** and **100,000-iteration peppered PBKDF2** password hashes.
-- Browser sessions use `__Host-susi_acct` `HttpOnly`, `Secure`, `SameSite=Lax` cookies; desktop/mobile clients seal session tokens inside OS keystores.
-- Full self-service **Download My Data (JSON)**, **Sign Out All Devices**, and **Delete Account Permanently** live directly inside Settings (DPDP/GDPR compliant).
+- Browser sessions use `__Host-susi_acct` `HttpOnly`, `Secure`, `SameSite=Strict` cookies; desktop/mobile clients seal session tokens inside OS keystores.
+- Full self-service **Download My Data (JSON)**, **Sign Out All Devices**, and **Delete Account Permanently** live directly inside **Settings → Account** (Mobile users can also sign in at **[https://susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** alongside in-app **Settings → Account** for DPDP/GDPR data export and deletion).
 
 ## 3. Supply-Chain & Runtime Guarantees
 - **Offline Ed25519 Signed Releases:** Every binary release carries `.sha256` and detached `.sig` sidecars verifiable offline against [`PUBLIC-SIGNING-KEYS.md`](../PUBLIC-SIGNING-KEYS.md).
-- **Runtime No-Code-Gen Law (`V-110`):** Declarative `susi.user-dsl/v1` Bricks and Walls strictly enforce `allow_code_execution: false` — they compute formulas and check approval gates deterministically without ever generating or executing shell scripts.
+- **Runtime No-Code-Gen Law:** Declarative `susi.user-dsl/v1` Bricks and Walls strictly enforce `allow_code_execution: false` — they compute formulas and check approval gates deterministically without ever generating or executing shell scripts.
 - **Zero-Leak Public Repository Firewall:** This repository contains zero runtime source code, zero secrets, and zero private commercial logic, enforced mechanically on every push.

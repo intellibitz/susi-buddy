@@ -11,5 +11,5 @@ Susi Buddy Free includes complimentary Starter AI answers out of the box, **and*
 ## Option 2: Bring Your Own API Key (BYOK)
 Paste any OpenAI-compatible, Anthropic, Gemini, DeepSeek, Groq, OpenRouter, or xAI API key into **Settings → Open-Protocol AI Brain**:
 - Susi auto-detects the provider from the key format.
-- Your key is **OS-sealed locally** (Windows DPAPI / macOS Keychain / Linux Secret Service / Android Keystore) and never transmitted to IntelliBitz servers.
+- On **Desktop & Mobile**, your key is **OS-sealed locally** (Windows DPAPI / macOS Keychain / Linux Secret Service / Android Keystore); on the **Web PWA**, optional BYOK keys are stored in browser `localStorage` on your device — never transmitted to IntelliBitz servers.
 - Susi's built-in **Smart ROI & 24h Cache** eliminates duplicate model calls so your BYOK budget stretches significantly further.

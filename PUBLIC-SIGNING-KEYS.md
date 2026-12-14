@@ -1,6 +1,6 @@
 # Official Release Signing Keys
 
-Every official **Susi Buddy Free** release package (`.zip`, `.tar.gz`, `.apk`, `.msix`) is cryptographically signed with IntelliBitz's **Ed25519 (RFC 8032)** package signing key. Detached `.sig` and `.sha256` sidecars are published beside every release artifact on both GitHub Releases and Cloudflare R2 (`https://susi.thevar.cc`).
+Every official **Susi Buddy Free** release package (`.zip`, `.tar.gz`, `.apk`) is cryptographically signed with IntelliBitz's **Ed25519 (RFC 8032)** package signing key. Detached `.sha256` checksum sidecars are published alongside every artifact on GitHub Releases, and detached `.sig` signatures are published on both GitHub Releases and Cloudflare R2 (`https://susi.thevar.cc`) for offline Ed25519 verification.
 
 ## Active Package Signing Public Key
 

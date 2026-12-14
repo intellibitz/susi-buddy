@@ -4,7 +4,7 @@ Susi Buddy is designed around **99.9% local-first `$0` device storage** and **ze
 
 ## Reporting a Vulnerability
 Please do **not** open a public GitHub Issue for security vulnerabilities. Report vulnerabilities privately to:
-- **Email:** `muthu.ramadoss@gmail.com` (Subject: `[SECURITY] Susi Buddy — <short summary>`)
+- **Email:** `security@thevar.cc` (Subject: `[SECURITY] Susi Buddy — <short summary>`)
 
 Include reproduction steps, platform/version, and impact. We acknowledge reports within 48 hours and coordinate responsible disclosure after a verified fix is published.
 
