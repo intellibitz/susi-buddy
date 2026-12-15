@@ -1,7 +1,7 @@
 # Ready-to-submit WinGet manifest for Susi Buddy Free ($0) portable x64
 # Or install directly from Microsoft Store today: winget install 9N15QG4VQV09
 PackageIdentifier: IntelliBitz.SusiBuddy
-PackageVersion: 3.18.47
+PackageVersion: 3.18.48
 PackageLocale: en-US
 Publisher: IntelliBitz (Saradha Automobiles)
 PublisherUrl: https://susi.thevar.cc
@@ -13,13 +13,13 @@ ShortDescription: Zero-config personal AI assistant with Day-1 memory, smart cac
 InstallerType: zip
 NestedInstallerType: portable
 NestedInstallerFiles:
-  - RelativeFilePath: susi-agent-vault-3.18.47-windows-x86_64\bin\susi-wall.exe
+  - RelativeFilePath: susi-agent-vault-3.18.48-windows-x86_64\bin\susi-wall.exe
     PortableCommandAlias: susi-buddy
-  - RelativeFilePath: susi-agent-vault-3.18.47-windows-x86_64\bin\susi.exe
+  - RelativeFilePath: susi-agent-vault-3.18.48-windows-x86_64\bin\susi.exe
     PortableCommandAlias: susi
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.47/susi-agent-vault-3.18.47-windows-x86_64.zip
-    InstallerSha256: 2A7AC0AE90EFA1EE4755568DB1E0674407C3B67429ACD34A6D2120F897147B55
+    InstallerUrl: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.48/susi-agent-vault-3.18.48-windows-x86_64.zip
+    InstallerSha256: 785156B53ADA8012281F32026110FBB503BA8E09C401AE36888586D9BE039223
 ManifestType: singleton
 ManifestVersion: 1.6.0
