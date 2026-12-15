@@ -8,7 +8,7 @@
   <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
   <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Android-Direct%20Signed%20APK-34A853?style=for-the-badge" alt="Android Direct Signed APK" /></a>
-  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.51-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.52-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
 ---
@@ -34,7 +34,7 @@ Most AI tools force you to configure models, pay before trying, re-explain your 
 | **Windows (`x86_64`)** | `winget install 9N15QG4VQV09` *(Microsoft Store)* or<br/>`scoop bucket add susi https://github.com/intellibitz/susi-buddy`<br/>`scoop install susi-buddy` | [Microsoft Store](https://apps.microsoft.com/detail/9N15QG4VQV09) · [Portable `.zip`](https://github.com/intellibitz/susi-buddy/releases) |
 | **Linux (`x86_64`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh` *(rootless installer, glibc 2.34+)* | [Signed `.tar.gz`](https://github.com/intellibitz/susi-buddy/releases) *(with rootless installer)* |
 | **Android (`arm64-v8a`)** | Google Play (`cc.thevar.susi`) — *Closed Testing* | **[Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases)** *(ready today; adds opt-in Call & SMS spam shield)* |
-| **macOS & iOS** | Native Apple Silicon/Intel & SwiftUI iOS releases publish automatically on the next Apple release cut (Homebrew Cask tap included when signed macOS builds land). | Track updates in [Releases](https://github.com/intellibitz/susi-buddy/releases) |
+| **macOS & iOS** | `brew tap intellibitz/susi-buddy https://github.com/intellibitz/susi-buddy`<br/>`brew install --cask susi-buddy` ([`Casks/susi-buddy.rb`](Casks/susi-buddy.rb)) | **[Signed Apple Silicon & Intel `.zip`](https://github.com/intellibitz/susi-buddy/releases)** · **[Signed `ios-arm64.ipa`](https://github.com/intellibitz/susi-buddy/releases)** |
 
 Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC-SIGNING-KEYS.md`](PUBLIC-SIGNING-KEYS.md) for offline verification.
 
