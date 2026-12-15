@@ -1,5 +1,5 @@
 {
-  "version": "3.18.51",
+  "version": "3.18.52",
   "description": "Susi Buddy Free ($0) \u2014 Zero-config personal AI assistant with local memory and pluggable Add-ons",
   "homepage": "https://susi.thevar.cc",
   "license": {
@@ -8,9 +8,9 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.51/susi-agent-vault-3.18.51-windows-x86_64.zip",
-      "hash": "6b2ba7946f3f0afab764c3bca4e1cd989d72febc7f51467fc987dfc73a30f1ce",
-      "extract_dir": "susi-agent-vault-3.18.51-windows-x86_64"
+      "url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-agent-vault-3.18.52-windows-x86_64.zip",
+      "hash": "c69464b86c856741e0818c5977a7c8bae61512d84f55484a19f284594cd90e7b",
+      "extract_dir": "susi-agent-vault-3.18.52-windows-x86_64"
     }
   },
   "bin": [
