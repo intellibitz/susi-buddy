@@ -1,6 +1,6 @@
 <p align="center">
   <strong>Susi Buddy Free (<code>$0</code>)</strong><br/>
-  Zero-config personal AI assistant &amp; pluggable Smart Wall across Windows, Linux, macOS, Android, iOS &amp; Web.
+  Zero-config personal AI assistant &amp; pluggable Add-ons across Windows, Linux, macOS, Android, iOS &amp; Web.
 </p>
 
 <p align="center">
@@ -17,12 +17,12 @@
 
 Most AI tools force you to configure models, pay before trying, re-explain your context every session, and store your private chats in someone else's cloud. **Susi Buddy Free (`$0`)** fixes that out of the box:
 
-- **One Single App Per OS — Never Download a Second App:** Start free with **Susi Buddy Free (`$0`)** and zero sign-in. Optional specialized Walls (**Buddy+**, **Buddy-Work**, **Buddy-Finance**, **Buddy-ERP**, **Buddy-Logistics**, **Buddy-GST**) unlock inside **Settings → Marketplace** as you need them.
+- **One Single App Per OS — Never Download a Second App:** Start free with **Susi Buddy Free (`$0`)** and zero sign-in. Optional specialized Add-ons (**Buddy+**, **Buddy-Work**, **Buddy-Finance**, **Buddy-ERP**, **Buddy-Logistics**, **Buddy-GST**) unlock inside **Settings → Marketplace** as you need them.
 - **Zero-Config, Day-1 Intelligence:** Personal memory, searchable & auto-categorized **Saved Chats**, 24-hour smart response caching, verifiable **Smart ROI & Savings**, and a `$0` local **Proactive Pulse** work automatically from turn one.
-- **99.9% Local-First (`$0` User Storage):** Your chats, notes, reminders, cache, and custom DSL recipes stay on **your** device — never mined or paywalled.
+- **99.9% Local-First (`$0` User Storage):** Your chats, notes, reminders, cache, and custom Automation Recipes stay on **your** device — never mined or paywalled.
 - **Regional Native Languages:** Auto-detects your region and speaks your local native language alongside sticky `English` in Settings (e.g., 100% Tamil + English in Tamil Nadu).
 - **Ecosystem OR Bring Your Own Brain (BYOK / Local Ollama):** Start immediately with complimentary Starter AI answers, or plug in **local Ollama (`$0`)** or your own OpenAI / Anthropic / Gemini / DeepSeek / Groq / OpenRouter key with automatic self-healing failover.
-- **Goals → Embedded-Brain DSL Bricks → Approval-Verified Results:** Import free Apache-2.0 declarative recipes from our Open DSL Gallery (`allow_code_execution: false`) or synthesize new ones in plain language.
+- **Goals → 10 Built-in Capabilities → Approval-Verified Results:** Import free Apache-2.0 declarative Automation Recipes from our Open Recipe Gallery (`allow_code_execution: false`) or synthesize new ones in plain language.
 
 ---
 
@@ -33,7 +33,7 @@ Most AI tools force you to configure models, pay before trying, re-explain your 
 | **Web (Instant PWA)** | **[Launch susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** *(zero install, zero sign-in)* | Installable directly from **[susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** |
 | **Windows (`x86_64`)** | `winget install 9N15QG4VQV09` *(Microsoft Store)* or<br/>`scoop bucket add susi https://github.com/intellibitz/susi-buddy`<br/>`scoop install susi-buddy` | [Microsoft Store](https://apps.microsoft.com/detail/9N15QG4VQV09) · [Portable `.zip`](https://github.com/intellibitz/susi-buddy/releases) |
 | **Linux (`x86_64`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh` *(rootless installer, glibc 2.34+)* | [Signed `.tar.gz`](https://github.com/intellibitz/susi-buddy/releases) *(with rootless installer)* |
-| **Android (`arm64-v8a`)** | Google Play (`cc.thevar.susi`) — *Internal Testing / Coming Soon* | **[Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases)** *(ready today; adds opt-in Call & SMS spam shield)* |
+| **Android (`arm64-v8a`)** | Google Play (`cc.thevar.susi`) — *Closed Testing* | **[Signed 16-KB Direct `.apk`](https://github.com/intellibitz/susi-buddy/releases)** *(ready today; adds opt-in Call & SMS spam shield)* |
 | **macOS & iOS** | Native Apple Silicon/Intel & SwiftUI iOS releases publish automatically on the next Apple release cut (Homebrew Cask tap included when signed macOS builds land). | Track updates in [Releases](https://github.com/intellibitz/susi-buddy/releases) |
 
 Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC-SIGNING-KEYS.md`](PUBLIC-SIGNING-KEYS.md) for offline verification.
@@ -77,9 +77,9 @@ Every release artifact is signed with IntelliBitz's Ed25519 key — see [`PUBLIC
 
 ---
 
-## Open `susi.user-dsl/v1` Starter Gallery (Apache-2.0 · `$0` Local & BYOK)
+## Free Starter Automation Recipe Gallery (Apache-2.0 · `$0` Local & BYOK)
 
-Every recipe below is pure declarative JSON (`allow_code_execution: false` — zero scripts, zero code generation) and runs in **1 click** inside **Susi Buddy Free** across Desktop, Android, iOS, and Web (**Settings → Marketplace → Your Custom Bricks & Walls** → **Import & Validate** on Web or **Import Recipe (`$0` Local)** on Desktop):
+Every Automation Recipe below is pure declarative JSON (`susi.user-dsl/v1`, `allow_code_execution: false` — zero scripts, zero code generation) and runs in **1 click** inside **Susi Buddy Free** across Desktop, Android, iOS, and Web (**Settings → Marketplace → Your Custom Skills & Recipes** → **Import & Validate** on Web or **Import Recipe (`$0` Local)** on Desktop):
 
 | # | Starter Recipe | Domain | What It Automates & Verifies |
 | :--- | :--- | :--- | :--- |
@@ -96,20 +96,20 @@ Every recipe below is pure declarative JSON (`allow_code_execution: false` — z
 | 11 | **[Local Ollama Developer PR Checklist](dsl/gallery/11-local-ollama-pr-review-checklist.json)** | Developer Advisory | Advisory-only (allow_code_execution: false) pull-request review rubric for local Ollama or BYOK models. |
 | 12 | **[Small Shop Evening Cash & Stock Tally Starter](dsl/gallery/12-small-shop-evening-cash-tally.json)** | Small Business Starter | Simple end-of-day drawer reconciliation checking cash, UPI receipts, and opening float. |
 
-- **Browse & Install Free Community Walls in 1 Click:** Discover all live `$0` Apache-2.0 Official Starter & Community Walls inside **Settings → Marketplace**, on the web at **[susi.thevar.cc/marketplace](https://susi.thevar.cc/marketplace)**, or in the public registry **[github.com/intellibitz/susi-marketplace](https://github.com/intellibitz/susi-marketplace)** (`susi vault market offers`).
+- **Browse & Install Free Community Plugins in 1 Click:** Discover all live `$0` Apache-2.0 Official Starter & Community Plugins inside **Settings → Marketplace**, on the web at **[susi.thevar.cc/marketplace](https://susi.thevar.cc/marketplace)**, or in the public registry **[github.com/intellibitz/susi-marketplace](https://github.com/intellibitz/susi-marketplace)** (`susi vault market offers`).
 - **Schema & Validator:** [`dsl/schema/susi-user-dsl-v1.schema.json`](dsl/schema/susi-user-dsl-v1.schema.json) · run `node dsl/validate.mjs` locally with zero dependencies.
-- **Publish Your Own Free Wall:** Publish directly inside Susi Buddy (**Settings → Marketplace → Publish Free to Marketplace**) or open a **[Submit a Free Wall](https://github.com/intellibitz/susi-marketplace/issues/new?template=submit_free_wall.yml)** issue on `intellibitz/susi-marketplace` (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
+- **Publish Your Own Free Plugin:** Publish directly inside Susi Buddy (**Settings → Marketplace → Publish Free to Marketplace**) or open a **[Submit a Free Plugin](https://github.com/intellibitz/susi-marketplace/issues/new?template=submit_free_wall.yml)** issue on `intellibitz/susi-marketplace` (see [`CONTRIBUTING.md`](CONTRIBUTING.md)).
 
 ---
 
 ## Guides, Privacy & Ecosystem
 
-- **[Quickstart Guide](docs/quickstart.md)** — Install, chat, and import your first DSL recipe in 60 seconds.
+- **[Quickstart Guide](docs/quickstart.md)** — Install, chat, and import your first Automation Recipe in 60 seconds.
 - **[Local Ollama & BYOK Setup](docs/ollama-and-byok.md)** — Connect unlimited `$0` local models or your own API keys.
 - **[MCP `2025-11-25` Integration](docs/mcp-integration.md)** — Plug Susi Buddy into Claude Desktop, Cursor, VS Code, or Zed.
 - **[Security & Privacy Architecture](docs/security-and-privacy.md)** — 99.9% local-first storage & 256-shard zero-plaintext-PII accounts.
-- **[Susi Marketplace (`intellibitz/susi-marketplace`)](https://github.com/intellibitz/susi-marketplace)** — Public Apache-2.0 Open Free-Wall Registry & Community Directory ([live store](https://susi.thevar.cc/marketplace)).
+- **[Susi Marketplace (`intellibitz/susi-marketplace`)](https://github.com/intellibitz/susi-marketplace)** — Public Apache-2.0 Open Plugin & Skill Registry & Community Directory ([live store](https://susi.thevar.cc/marketplace)).
 - **[Susi Tools (`intellibitz/susi-tools`)](https://github.com/intellibitz/susi-tools)** — Apache-2.0 development tooling for the Susi AI OS ecosystem.
 
 ## About This Repository
-This public repository is the official storefront, signed release hub, developer package-manager tap (`Scoop` / `WinGet`), and Apache-2.0 Open DSL Community Gallery for **Susi Buddy Free (`$0`)**. Susi Buddy's 6-OS runtime engine and commercial Marketplace Walls (`Buddy+`, `Buddy-Work`, `Buddy-Finance`, `Buddy-ERP`, etc.) are proprietary commercial software maintained privately by **Saradha Automobiles (division IntelliBitz)**. See [`LICENSE`](LICENSE) and [`TRADEMARK.md`](TRADEMARK.md).
+This public repository is the official storefront, signed release hub, developer package-manager tap (`Scoop` / `WinGet`), and Apache-2.0 Open Automation Recipe Gallery for **Susi Buddy Free (`$0`)**. Susi Buddy's 6-OS runtime engine and commercial Marketplace Add-ons (`Buddy+`, `Buddy-Work`, `Buddy-Finance`, `Buddy-ERP`, etc.) are proprietary commercial software maintained privately by **Saradha Automobiles (division IntelliBitz)**. See [`LICENSE`](LICENSE) and [`TRADEMARK.md`](TRADEMARK.md).

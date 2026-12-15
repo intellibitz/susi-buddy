@@ -1,6 +1,6 @@
-name: Submit a Free DSL Recipe
-description: Share an Apache-2.0 declarative susi.user-dsl/v1 recipe (or publish directly to Susi Marketplace).
-labels: ["dsl-recipe"]
+name: Submit a Free Automation Recipe
+description: Share an Apache-2.0 declarative Automation Recipe (susi.user-dsl/v1) or publish directly to Susi Marketplace.
+labels: ["automation-recipe"]
 body:
   - type: markdown
     attributes:
@@ -16,7 +16,7 @@ body:
   - type: textarea
     id: json
     attributes:
-      label: Validated susi.user-dsl/v1 JSON
+      label: Validated Automation Recipe JSON (susi.user-dsl/v1)
       description: Must pass `node dsl/validate.mjs` with `allow_code_execution: false` and zero PII/secrets.
       render: json
     validations:

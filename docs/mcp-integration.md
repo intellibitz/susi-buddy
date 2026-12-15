@@ -1,6 +1,6 @@
 # MCP `2025-11-25` Integration Guide
 
-Susi Buddy's desktop CLI (`susi`) exposes a standard **Model Context Protocol (`2025-11-25`)** stdio server so compatible coding assistants and desktop tools (Claude Desktop, Cursor, VS Code, Zed, Neovim) can query Susi's local memory, goals, and licensed Walls safely.
+Susi Buddy's desktop CLI (`susi`) exposes a standard **Model Context Protocol (`2025-11-25`)** stdio server so compatible coding assistants and desktop tools (Claude Desktop, Cursor, VS Code, Zed, Neovim) can query Susi's local memory, goals, and licensed Add-ons safely.
 
 ## Stdio MCP Server Command
 ```json
