@@ -1,6 +1,6 @@
 {
-  "version": "3.18.48",
-  "description": "Susi Buddy Free ($0) \u2014 Zero-config personal AI assistant and pluggable Smart Wall",
+  "version": "3.18.49",
+  "description": "Susi Buddy Free ($0) \u2014 Zero-config personal AI assistant with local memory and pluggable Add-ons",
   "homepage": "https://susi.thevar.cc",
   "license": {
     "identifier": "Proprietary",
@@ -8,9 +8,9 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.48/susi-agent-vault-3.18.48-windows-x86_64.zip",
-      "hash": "785156b53ada8012281f32026110fbb503ba8e09c401ae36888586d9be039223",
-      "extract_dir": "susi-agent-vault-3.18.48-windows-x86_64"
+      "url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-windows-x86_64.zip",
+      "hash": "ef862ad77d6ec6d66e7b40214aa4bd1d544b888f19d8df16614e7da8d62a0278",
+      "extract_dir": "susi-agent-vault-3.18.49-windows-x86_64"
     }
   },
   "bin": [
@@ -29,6 +29,6 @@
   ],
   "notes": [
     "Launch Susi Buddy from the Start Menu or run `susi-buddy`.",
-    "Optional paid Walls unlock in-app under Settings -> Marketplace."
+    "Optional licensed Add-ons unlock in-app under Settings -> Marketplace."
   ]
 }
