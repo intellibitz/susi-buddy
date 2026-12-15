@@ -1,33 +1,33 @@
 {
   "schema": "susi.public-releases/v1",
   "product": "Susi Buddy Free",
-  "version": "3.18.49",
+  "version": "3.18.50",
   "portal": "https://susi.thevar.cc",
   "signing_key_hex": "7c9062348ba596327e45f7cfbf74307e20671df06aeab3e7fee4ab2a13aee51c",
   "releases": [
     {
       "target": "windows-msix",
       "label": "Windows Store Package (.msix)",
-      "version": "3.18.49",
-      "name": "susi-wall-3.18.49-windows-x86_64.msix",
-      "bytes": 21052486,
-      "sha256": "c693150039158454ea79f04952b3eef0bda4417d6ed7fe7c8a1954536aa09802",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.49-windows-x86_64.msix",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.49-windows-x86_64.msix.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-wall-3.18.49-windows-x86_64.msix",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-wall-3.18.49-windows-x86_64.msix.sig"
+      "version": "3.18.50",
+      "name": "susi-wall-3.18.50-windows-x86_64.msix",
+      "bytes": 21051416,
+      "sha256": "d1e72165cf459ff68f4e91afeee015f391a6b2a8af31168976fa28993b7638c7",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.50-windows-x86_64.msix",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.50-windows-x86_64.msix.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-wall-3.18.50-windows-x86_64.msix",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-wall-3.18.50-windows-x86_64.msix.sig"
     },
     {
       "target": "windows-x86_64",
       "label": "Windows Portable (.zip)",
-      "version": "3.18.49",
-      "name": "susi-agent-vault-3.18.49-windows-x86_64.zip",
-      "bytes": 52221459,
-      "sha256": "ef862ad77d6ec6d66e7b40214aa4bd1d544b888f19d8df16614e7da8d62a0278",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-windows-x86_64.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-windows-x86_64.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-windows-x86_64.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-windows-x86_64.zip.sig"
+      "version": "3.18.50",
+      "name": "susi-agent-vault-3.18.50-windows-x86_64.zip",
+      "bytes": 52219411,
+      "sha256": "d471a888b14daee24870299e68082716af4f252b1229ceed78dd82a62ee60e35",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-windows-x86_64.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-windows-x86_64.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-windows-x86_64.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-windows-x86_64.zip.sig"
     },
     {
       "target": "linux-x86_64",
@@ -44,26 +44,26 @@
     {
       "target": "android-susi-wall",
       "label": "Android \u2014 Susi Buddy (cc.thevar.susi)",
-      "version": "3.18.49",
-      "name": "susi-agent-vault-3.18.49-android-arm64-v8a.apk",
-      "bytes": 15193242,
-      "sha256": "582dfa19262fc21567b8ab0b4fdec0e39c57d4b3d8494ae091ad803d1a53e19a",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-android-arm64-v8a.apk",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-android-arm64-v8a.apk.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-android-arm64-v8a.apk",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-android-arm64-v8a.apk.sig"
+      "version": "3.18.50",
+      "name": "susi-agent-vault-3.18.50-android-arm64-v8a.apk",
+      "bytes": 15197338,
+      "sha256": "71925ed54ed3348582336046b9a11d79ce2c4c93679e3016852c13a9ef57a415",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-android-arm64-v8a.apk",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-android-arm64-v8a.apk.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-android-arm64-v8a.apk",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-android-arm64-v8a.apk.sig"
     },
     {
       "target": "web",
       "label": "Web Standalone PWA Archive (.zip)",
-      "version": "3.18.49",
-      "name": "susi-agent-vault-3.18.49-web.zip",
+      "version": "3.18.50",
+      "name": "susi-agent-vault-3.18.50-web.zip",
       "bytes": 1697799,
-      "sha256": "a3ce77bb5bccd27b596722fbaca986c81283bf0f8d8b4e21a0703e21a56ae0b3",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-web.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.49-web.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-web.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.49/susi-agent-vault-3.18.49-web.zip.sig"
+      "sha256": "2ac880cdacc3c4a663d6ccfc2fe066cd718bdba2200fcda5dd31dd8004381855",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-web.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.50-web.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-web.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.50/susi-agent-vault-3.18.50-web.zip.sig"
     }
   ]
 }
