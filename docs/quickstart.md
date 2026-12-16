@@ -3,20 +3,47 @@
 Get running in under 60 seconds with **zero sign-in and zero API key configuration**.
 
 ## 1. Pick Your Platform
-- **Web (Instant, Zero Install):** Open **[https://susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** in Chrome, Edge, Safari, or Firefox (works offline as a PWA with `IndexedDB` local persistence).
-- **Windows:**
+
+Full download center for all 6 OSes and Linux distributions: **[https://susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)**
+
+- **Web (Instant PWA, Zero Install):** Open **[https://susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** in Chrome, Edge, Safari, or Firefox (works offline as an installable PWA with `IndexedDB` local persistence), or download the signed Web archive from `/downloads`.
+- **Windows (`x86_64`):**
   - Microsoft Store / WinGet: `winget install 9N15QG4VQV09`
+  - WinGet portable: `winget install IntelliBitz.SusiBuddy`
   - Scoop:
     ```powershell
     scoop bucket add susi https://github.com/intellibitz/susi-buddy
     scoop install susi-buddy
     ```
-  - Or grab the signed portable `.zip` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases).
-- **Linux (`x86_64`, glibc 2.34+):**
+  - Or download the signed `.msix` or portable `.zip` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)** or [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases).
+- **Linux (`x86_64`, `glibc 2.34+`):**
+  - **Debian / Ubuntu / Mint / Pop!_OS (APT):**
+    ```sh
+    curl -fsSL https://susi.thevar.cc/apt/susi-archive-keyring.gpg | sudo tee /usr/share/keyrings/susi-archive-keyring.gpg >/dev/null
+    echo "deb [arch=amd64 signed-by=/usr/share/keyrings/susi-archive-keyring.gpg] https://susi.thevar.cc/apt stable main" | sudo tee /etc/apt/sources.list.d/susi-buddy.list
+    sudo apt-get update && sudo apt-get install -y susi-buddy
+    ```
+  - **Fedora / RHEL / Rocky / Alma / openSUSE (DNF):**
+    ```sh
+    sudo curl -fsSL https://susi.thevar.cc/rpm/susi-buddy.repo -o /etc/yum.repos.d/susi-buddy.repo
+    sudo dnf install -y susi-buddy
+    ```
+  - **Arch Linux / Manjaro / EndeavourOS:** Build from [`packaging/arch/PKGBUILD`](../packaging/arch/PKGBUILD) with `makepkg -si`.
+  - **Universal (`AppImage`, `install.sh`, Homebrew Linux, Flatpak, Snap):**
+    ```sh
+    curl -fsSL https://susi.thevar.cc/install.sh | sh
+    # or Homebrew on Linux:
+    brew install intellibitz/susi-buddy/susi-buddy
+    ```
+    Signed `.AppImage`, Flatpak (`packaging/flatpak/cc.thevar.SusiBuddy.yml`), and Snap (`packaging/snap/snapcraft.yaml`) manifests are included.
+- **macOS (`arm64` / `x86_64`):**
   ```sh
-  curl -fsSL https://susi.thevar.cc/install.sh | sh
+  brew tap intellibitz/susi-buddy https://github.com/intellibitz/susi-buddy
+  brew install --cask susi-buddy
   ```
-- **Android (`arm64-v8a`):** Download the signed 16-KB direct `.apk` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (includes full opt-in Call & SMS spam screening). Google Play (`cc.thevar.susi`) is currently in **Closed Testing**.
+  Or download the signed Apple Silicon or Intel `.zip` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)**.
+- **Android (`arm64-v8a`):** Download the signed 16-KB direct `.apk` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)** or [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (includes full opt-in Call & SMS spam screening). Google Play (`cc.thevar.susi`) is currently in **Closed Testing**.
+- **iOS (`arm64`):** Download the signed `ios-arm64.ipa` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases).
 
 ## 2. Ask Your First Goal
 Just type naturally in chat — no prompts to tune, no memory toggles to flip:

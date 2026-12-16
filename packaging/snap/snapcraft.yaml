@@ -1,0 +1,40 @@
+name: susi-buddy
+base: core24
+version: '3.18.52'
+summary: Zero-config personal AI assistant ($0)
+description: |
+  Susi Buddy Free ($0) brings personal memory, searchable Saved Chats, 24-hour
+  smart caching, regional native languages, local Ollama / BYOK support, and
+  pluggable Add-ons in one native app.
+grade: stable
+confinement: strict
+architectures:
+  - amd64
+license: Proprietary
+
+apps:
+  susi-buddy:
+    command: bin/susi-wall
+    desktop: share/applications/susi.desktop
+    plugs:
+      - desktop
+      - desktop-legacy
+      - wayland
+      - x11
+      - opengl
+      - network
+      - home
+  susi:
+    command: bin/susi
+    plugs:
+      - network
+      - home
+
+parts:
+  susi-buddy:
+    plugin: dump
+    source: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-agent-vault-3.18.52-linux-x86_64.tar.gz
+    source-type: tar
+    source-checksum: sha256/4977e4952e9cf9192b03277d2ab746f065603cc8c5d13664847b5bdcf04be311
+    organize:
+      share/icons/hicolor/scalable/apps/susi.svg: meta/gui/susi.svg

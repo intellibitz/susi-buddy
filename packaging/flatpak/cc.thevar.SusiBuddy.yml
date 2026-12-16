@@ -1,0 +1,34 @@
+app-id: cc.thevar.SusiBuddy
+runtime: org.freedesktop.Platform
+runtime-version: '24.08'
+sdk: org.freedesktop.Sdk
+command: susi-wall
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=fallback-x11
+  - --socket=wayland
+  - --device=dri
+  - --filesystem=xdg-documents
+modules:
+  - name: susi-buddy
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 bin/susi /app/bin/susi
+      - install -Dm755 bin/susi-wall /app/bin/susi-wall
+      - install -Dm644 share/applications/susi.desktop /app/share/applications/cc.thevar.SusiBuddy.desktop
+      - sed -i 's/^Icon=susi$/Icon=cc.thevar.SusiBuddy/' /app/share/applications/cc.thevar.SusiBuddy.desktop
+      - install -Dm644 share/icons/hicolor/scalable/apps/susi.svg /app/share/icons/hicolor/scalable/apps/cc.thevar.SusiBuddy.svg
+      - mkdir -p /app/share/susi /app/share/nvim /app/share/metainfo
+      - cp -a share/susi/. /app/share/susi/
+      - install -Dm644 share/susi-console.vsix /app/share/susi/susi-console.vsix
+      - cp -a share/nvim/. /app/share/nvim/
+      - install -Dm644 cc.thevar.SusiBuddy.metainfo.xml /app/share/metainfo/cc.thevar.SusiBuddy.metainfo.xml
+    sources:
+      - type: archive
+        url: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-agent-vault-3.18.52-linux-x86_64.tar.gz
+        sha256: 4977e4952e9cf9192b03277d2ab746f065603cc8c5d13664847b5bdcf04be311
+        only-arches:
+          - x86_64
+      - type: file
+        path: cc.thevar.SusiBuddy.metainfo.xml

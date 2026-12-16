@@ -42,6 +42,42 @@
       "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-agent-vault-3.18.52-linux-x86_64.tar.gz.sig"
     },
     {
+      "target": "linux-deb",
+      "label": "Linux Debian/Ubuntu (.deb amd64)",
+      "version": "3.18.52",
+      "name": "susi-buddy_3.18.52_amd64.deb",
+      "bytes": 14590768,
+      "sha256": "9f7fa356aa6aa3949a7249bfb66b63007ca6a01df1a074223b2d42c307ff8352",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy_3.18.52_amd64.deb",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy_3.18.52_amd64.deb.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy_3.18.52_amd64.deb",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy_3.18.52_amd64.deb.sig"
+    },
+    {
+      "target": "linux-rpm",
+      "label": "Linux Fedora/RHEL/openSUSE (.rpm x86_64)",
+      "version": "3.18.52",
+      "name": "susi-buddy-3.18.52-1.x86_64.rpm",
+      "bytes": 22776660,
+      "sha256": "a53399e2f1901657c157ffa0e8ad6a3b12fe482f470d41378c6950f1b8f3a973",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy-3.18.52-1.x86_64.rpm",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy-3.18.52-1.x86_64.rpm.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy-3.18.52-1.x86_64.rpm",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy-3.18.52-1.x86_64.rpm.sig"
+    },
+    {
+      "target": "linux-appimage",
+      "label": "Linux Universal (.AppImage x86_64)",
+      "version": "3.18.52",
+      "name": "susi-buddy-3.18.52-x86_64.AppImage",
+      "bytes": 21674488,
+      "sha256": "08fb8b3153e72fe0801705a3184ac7cccdbd87adc9bab2779c3fddbd3b89c5ab",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy-3.18.52-x86_64.AppImage",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-buddy-3.18.52-x86_64.AppImage.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy-3.18.52-x86_64.AppImage",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-buddy-3.18.52-x86_64.AppImage.sig"
+    },
+    {
       "target": "android-susi-wall",
       "label": "Android \u2014 Susi Buddy (cc.thevar.susi)",
       "version": "3.18.52",

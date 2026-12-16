@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>cc.thevar.SusiBuddy</id>
+  <name>Susi Buddy</name>
+  <summary>Zero-config personal AI assistant with local memory and pluggable Add-ons</summary>
+  <metadata_license>Apache-2.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <description>
+    <p>
+      Susi Buddy Free ($0) brings personal memory, searchable Saved Chats, 24-hour smart
+      response caching, regional native languages, local Ollama and BYOK support, and
+      approval-verified automation workflows into one native desktop app.
+    </p>
+  </description>
+  <launchable type="desktop-id">cc.thevar.SusiBuddy.desktop</launchable>
+  <url type="homepage">https://susi.thevar.cc</url>
+  <url type="bugtracker">https://github.com/intellibitz/susi-buddy/issues</url>
+  <developer id="cc.thevar">
+    <name>IntelliBitz (Saradha Automobiles)</name>
+  </developer>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="3.18.52" date="2026-12-16">
+      <description>
+        <p>Susi Buddy Free v3.18.52 release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

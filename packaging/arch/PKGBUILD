@@ -1,0 +1,38 @@
+# Maintainer: IntelliBitz <support@thevar.cc>
+pkgname=susi-buddy-bin
+pkgver=3.18.52
+pkgrel=1
+pkgdesc="Susi Buddy Free (\$0) - Zero-config personal AI assistant"
+arch=('x86_64')
+url="https://susi.thevar.cc"
+license=('custom:Proprietary')
+depends=('glibc>=2.34')
+optdepends=(
+  'gtk3: native desktop graphical interface'
+  'libx11: X11 display support'
+  'wayland: Wayland display support'
+)
+provides=('susi' 'susi-wall')
+conflicts=('susi-buddy')
+source=("https://github.com/intellibitz/susi-buddy/releases/download/v${pkgver}/susi-agent-vault-${pkgver}-linux-x86_64.tar.gz")
+sha256sums=('4977e4952e9cf9192b03277d2ab746f065603cc8c5d13664847b5bdcf04be311')
+
+package() {
+  local _src="${srcdir}/susi-agent-vault-${pkgver}-linux-x86_64"
+  install -Dm755 "${_src}/bin/susi" "${pkgdir}/usr/bin/susi"
+  install -Dm755 "${_src}/bin/susi-wall" "${pkgdir}/usr/bin/susi-wall"
+  install -Dm644 "${_src}/share/applications/susi.desktop" "${pkgdir}/usr/share/applications/susi.desktop"
+  install -Dm644 "${_src}/share/icons/hicolor/scalable/apps/susi.svg" "${pkgdir}/usr/share/icons/hicolor/scalable/apps/susi.svg"
+
+  install -dm755 "${pkgdir}/usr/share/susi"
+  cp -a "${_src}/share/susi/." "${pkgdir}/usr/share/susi/"
+  install -Dm644 "${_src}/share/susi-console.vsix" "${pkgdir}/usr/share/susi/susi-console.vsix"
+
+  install -dm755 "${pkgdir}/usr/share/nvim"
+  cp -a "${_src}/share/nvim/." "${pkgdir}/usr/share/nvim/"
+
+  install -dm755 "${pkgdir}/usr/share/licenses/${pkgname}"
+  cp -a "${_src}/LICENSES/." "${pkgdir}/usr/share/licenses/${pkgname}/"
+  install -Dm644 "${_src}/THIRD_PARTY_NOTICES" "${pkgdir}/usr/share/licenses/${pkgname}/THIRD_PARTY_NOTICES"
+  install -Dm644 "${_src}/README.md" "${pkgdir}/usr/share/doc/${pkgname}/README.md"
+}
