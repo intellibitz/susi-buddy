@@ -2,7 +2,27 @@
 
 Susi Buddy's desktop CLI (`susi`) exposes a standard **Model Context Protocol (`2025-11-25`)** stdio server so compatible coding assistants and desktop tools (Claude Desktop, Cursor, VS Code, Zed, Neovim) can query Susi's local memory, goals, and licensed Add-ons safely.
 
-## Stdio MCP Server Command
+## Stdio MCP Server Commands
+
+### Susi Buddy Local MCP (`susi buddy mcp`, Zero-Sign-In)
+Connects Claude Desktop, Claude Code, Cursor, Codex, Gemini CLI, VS Code, Windsurf, or Antigravity to Susi Buddy's local declarative recipes (`susi.user-dsl/v1`), personal memory, and installed Apache-2.0 Marketplace plugins:
+```json
+{
+  "mcpServers": {
+    "susi-buddy": {
+      "command": "susi",
+      "args": ["buddy", "mcp"]
+    }
+  }
+}
+```
+1-line auto-registration for supported AI hosts:
+```sh
+susi buddy mcp register cursor
+# or: susi buddy mcp-connect cursor | claude_desktop | claude_code | codex | gemini | vscode | windsurf | antigravity
+```
+
+### Licensed Agent MCP (`susi agent mcp`)
 ```json
 {
   "mcpServers": {
