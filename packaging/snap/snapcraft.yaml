@@ -38,3 +38,6 @@ parts:
     source-checksum: sha256/4977e4952e9cf9192b03277d2ab746f065603cc8c5d13664847b5bdcf04be311
     organize:
       share/icons/hicolor/scalable/apps/susi.svg: meta/gui/susi.svg
+    override-build: |
+      craftctl default
+      sed -i 's|^Icon=.*|Icon=${SNAP}/meta/gui/susi.svg|' "$CRAFT_PART_INSTALL/share/applications/susi.desktop"

@@ -19,6 +19,6 @@ class SusiBuddy < Formula
   end
 
   test do
-    assert_match "susi 3.18.52", shell_output("#{bin}/susi --version")
+    assert_match "susi #{version}", shell_output("#{bin}/susi --version")
   end
 end

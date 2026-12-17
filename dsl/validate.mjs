@@ -157,6 +157,18 @@ export function validateRecipe(filePath) {
   if (metaTemplate.length < 16 || metaTemplate.length > 600) {
     throw new Error(`${filePath}: meta_template / brain_meta_template must be 16..600 characters`);
   }
+  if (!Array.isArray(obj.verification_rules) || obj.verification_rules.length < 1 || obj.verification_rules.length > 6) {
+    throw new Error(`${filePath}: verification_rules must contain 1..6 verification rule strings`);
+  }
+  for (let i = 0; i < obj.verification_rules.length; i += 1) {
+    const vr = typeof obj.verification_rules[i] === "string" ? obj.verification_rules[i].trim() : "";
+    if (vr.length < 6 || vr.length > 200) {
+      throw new Error(`${filePath}: verification_rules[${i}] must be 6..200 characters`);
+    }
+  }
+  if (typeof obj.requires_approval !== "boolean") {
+    throw new Error(`${filePath}: requires_approval must be a boolean`);
+  }
   if (!Array.isArray(obj.reusable_bricks) || obj.reusable_bricks.length < 1 || obj.reusable_bricks.length > 6) {
     throw new Error(`${filePath}: reusable_bricks must contain 1..6 canonical Susi Lego Bricks`);
   }

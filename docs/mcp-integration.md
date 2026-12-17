@@ -19,7 +19,7 @@ Connects Claude Desktop, Claude Code, Cursor, Codex, Gemini CLI, VS Code, Windsu
 1-line auto-registration for supported AI hosts:
 ```sh
 susi buddy mcp register cursor
-# or: susi buddy mcp-connect cursor | claude_desktop | claude_code | codex | gemini | vscode | windsurf | antigravity
+# or: susi buddy mcp connect cursor | claude_desktop | claude_code | codex | gemini | vscode | windsurf | antigravity
 ```
 
 ### Licensed Agent MCP (`susi agent mcp`)
