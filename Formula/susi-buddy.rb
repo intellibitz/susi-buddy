@@ -1,12 +1,12 @@
 class SusiBuddy < Formula
   desc "Zero-config personal AI assistant with local memory and pluggable Add-ons"
   homepage "https://susi.thevar.cc"
-  version "3.18.52"
+  version "3.18.53"
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.52/susi-agent-vault-3.18.52-linux-x86_64.tar.gz"
-      sha256 "4977e4952e9cf9192b03277d2ab746f065603cc8c5d13664847b5bdcf04be311"
+      url "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.53/susi-agent-vault-3.18.53-linux-x86_64.tar.gz"
+      sha256 "5a68cff6628e93c2cc46b943da2363a01144711d1c802e8a296fedc6978f13f5"
     end
   end
 
