@@ -8,7 +8,7 @@
   <a href="https://susi.thevar.cc/downloads"><img src="https://img.shields.io/badge/All%20Downloads-6%20OSes%20%2B%20Linux-245b96?style=for-the-badge" alt="All Downloads" /></a>
   <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
-  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.53-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.54-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
 ---
