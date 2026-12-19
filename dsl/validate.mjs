@@ -80,8 +80,7 @@ function validateFormulaExpr(expr, knownVars) {
   return null;
 }
 
-export function validateRecipe(filePath) {
-  const rawText = fs.readFileSync(filePath, "utf8");
+export function validateRecipeText(rawText, filePath = "<memory>") {
   const rawBytes = Buffer.byteLength(rawText, "utf8");
   if (rawBytes > MAX_RECIPE_BYTES) {
     throw new Error(`${filePath}: exceeds ${MAX_RECIPE_BYTES}-byte recipe size limit (${rawBytes} bytes)`);
@@ -246,6 +245,10 @@ export function validateRecipe(filePath) {
     }
   }
   return obj.id;
+}
+
+export function validateRecipe(filePath) {
+  return validateRecipeText(fs.readFileSync(filePath, "utf8"), filePath);
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
