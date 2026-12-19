@@ -1,6 +1,6 @@
 # Maintainer: IntelliBitz <support@thevar.cc>
 pkgname=susi-buddy-bin
-pkgver=3.18.55
+pkgver=3.18.57
 pkgrel=1
 pkgdesc="Susi Buddy Free (\$0) - Zero-config personal AI assistant"
 arch=('x86_64')
@@ -15,7 +15,7 @@ optdepends=(
 provides=('susi' 'susi-wall')
 conflicts=('susi-buddy')
 source=("https://github.com/intellibitz/susi-buddy/releases/download/v${pkgver}/susi-agent-vault-${pkgver}-linux-x86_64.tar.gz")
-sha256sums=('336292b96ab62052d886c474afc2c71f7bb5ea68dea7573f51e154a2caf7a2ad')
+sha256sums=('af4b5b95d484101e80446e9d03e5e30c5ff79a7921b5bb2394a9ec514cb9c320')
 
 package() {
   local _src="${srcdir}/susi-agent-vault-${pkgver}-linux-x86_64"
