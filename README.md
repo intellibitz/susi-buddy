@@ -11,6 +11,12 @@
   <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.55-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
+<div align="center">
+
+[![M8ven Verified](https://m8ven.ai/badge/mcp/intellibitz-susi-buddy-4yaudj?v=885a13f33028ff9a5f0c72d0bae86844&variant=verified)](https://m8ven.ai/mcp/intellibitz-susi-buddy-4yaudj?s=readme)
+
+</div>
+
 ---
 
 ## Why Susi Buddy?
