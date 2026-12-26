@@ -1,6 +1,6 @@
 pkgbase = susi-buddy-bin
 	pkgdesc = Susi Buddy Free ($0) - Zero-config personal AI assistant
-	pkgver = 3.18.58
+	pkgver = 3.18.63
 	pkgrel = 1
 	url = https://susi.thevar.cc
 	arch = x86_64
@@ -12,7 +12,7 @@ pkgbase = susi-buddy-bin
 	provides = susi
 	provides = susi-wall
 	conflicts = susi-buddy
-	source = https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-linux-x86_64.tar.gz
-	sha256sums = 9980075f2d2df0ede9a8814bce0c2170e1873e4fb58dfdbd17b0ccc583a8c088
+	source = https://github.com/intellibitz/susi-buddy/releases/download/v3.18.63/susi-agent-vault-3.18.63-linux-x86_64.tar.gz
+	sha256sums = fb652aff70594d2122eed7d209e70d019602eea69f16092194f27ae4b6c07826
 
 pkgname = susi-buddy-bin

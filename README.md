@@ -8,7 +8,7 @@
   <a href="https://susi.thevar.cc/downloads"><img src="https://img.shields.io/badge/All%20Downloads-6%20OSes%20%2B%20Linux-245b96?style=for-the-badge" alt="All Downloads" /></a>
   <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
-  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.58-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.63-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
 <div align="center">
@@ -45,7 +45,7 @@ Browse the full interactive download center at **[susi.thevar.cc/downloads](http
 | **Linux — Arch / Manjaro / EndeavourOS** | [`packaging/arch/PKGBUILD`](packaging/arch/PKGBUILD) (`makepkg -si`) | [`.SRCINFO`](packaging/arch/.SRCINFO) |
 | **Linux — Universal (`glibc 2.34+`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh`<br/>`brew install intellibitz/susi-buddy/susi-buddy` ([`Formula/susi-buddy.rb`](Formula/susi-buddy.rb)) | [Signed `.AppImage`](https://susi.thevar.cc/v1/foundation/download/linux-appimage) · [Signed `.tar.gz`](https://susi.thevar.cc/v1/foundation/download/linux-x86_64) · [Flatpak](packaging/flatpak/cc.thevar.SusiBuddy.yml) · [Snap](packaging/snap/snapcraft.yaml) |
 | **macOS (`arm64` / `x86_64`)** | `brew tap intellibitz/susi-buddy https://github.com/intellibitz/susi-buddy`<br/>`brew install --cask susi-buddy` ([`Casks/susi-buddy.rb`](Casks/susi-buddy.rb)) | [Apple Silicon `.zip`](https://susi.thevar.cc/v1/foundation/download/macos-aarch64) · [Intel `.zip`](https://susi.thevar.cc/v1/foundation/download/macos-x86_64) |
-| **Android (`arm64-v8a`)** | Google Play (`cc.thevar.susi`) — *Closed Testing* | **[Signed 16-KB Direct `.apk`](https://susi.thevar.cc/v1/foundation/download/android-susi-wall)** *(adds opt-in Call & SMS spam shield)* |
+| **Android (`arm64-v8a`)** | **[Google Play (`cc.thevar.susi`)](https://play.google.com/store/apps/details?id=cc.thevar.susi)** | **[Signed 16-KB Direct `.apk`](https://susi.thevar.cc/v1/foundation/download/android-susi-wall)** *(adds opt-in Call & SMS spam shield)* |
 | **iOS (`arm64`)** | Sideload / TestFlight pipeline | **[Signed `ios-arm64.ipa`](https://github.com/intellibitz/susi-buddy/releases)** |
 
 Every release artifact is signed with IntelliBitz's Ed25519 key and APT/DNF metadata with our GPG key — see [`PUBLIC-SIGNING-KEYS.md`](PUBLIC-SIGNING-KEYS.md) for offline verification.

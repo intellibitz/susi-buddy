@@ -42,7 +42,7 @@ Full download center for all 6 OSes and Linux distributions: **[https://susi.the
   brew install --cask susi-buddy
   ```
   Or download the signed Apple Silicon or Intel `.zip` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)**.
-- **Android (`arm64-v8a`):** Download the signed 16-KB direct `.apk` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)** or [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (includes full opt-in Call & SMS spam screening). Google Play (`cc.thevar.susi`) is currently in **Closed Testing**.
+- **Android (`arm64-v8a`):** Install from **[Google Play (`cc.thevar.susi`)](https://play.google.com/store/apps/details?id=cc.thevar.susi)** or download the signed 16-KB direct `.apk` from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)** / [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases) (includes full opt-in Call & SMS spam screening).
 - **iOS (`arm64`):** Download the signed `ios-arm64.ipa` from [GitHub Releases](https://github.com/intellibitz/susi-buddy/releases).
 
 ## 2. Ask Your First Goal
