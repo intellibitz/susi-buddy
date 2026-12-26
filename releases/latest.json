@@ -8,14 +8,14 @@
     {
       "target": "windows-msix",
       "label": "Windows Store Package (.msix)",
-      "version": "3.18.58",
-      "name": "susi-wall-3.18.58-windows-x86_64.msix",
-      "bytes": 23515167,
-      "sha256": "3e1e6d7ca14333d57ef040b83e9838d8e21e974b8d1f02a1d54c951de93d295b",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.58-windows-x86_64.msix",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.58-windows-x86_64.msix.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-wall-3.18.58-windows-x86_64.msix",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-wall-3.18.58-windows-x86_64.msix.sig"
+      "version": "3.18.63",
+      "name": "susi-wall-3.18.63-windows-x86_64.msix",
+      "bytes": 25623424,
+      "sha256": "c35145c6b01255e4179b6cec7c45de652ace5e3a8a5ae749096f98863cd97315",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.63-windows-x86_64.msix",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.63-windows-x86_64.msix.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.63/susi-wall-3.18.63-windows-x86_64.msix",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.63/susi-wall-3.18.63-windows-x86_64.msix.sig"
     },
     {
       "target": "windows-x86_64",
