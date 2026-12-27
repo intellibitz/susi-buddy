@@ -1,6 +1,6 @@
 name: susi-buddy
 base: core24
-version: '3.18.63'
+version: '3.18.64'
 summary: Zero-config personal AI assistant ($0)
 description: |
   Susi Buddy Free ($0) brings personal memory, searchable Saved Chats, 24-hour
@@ -33,9 +33,9 @@ apps:
 parts:
   susi-buddy:
     plugin: dump
-    source: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.63/susi-agent-vault-3.18.63-linux-x86_64.tar.gz
+    source: https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-linux-x86_64.tar.gz
     source-type: tar
-    source-checksum: sha256/fb652aff70594d2122eed7d209e70d019602eea69f16092194f27ae4b6c07826
+    source-checksum: sha256/44a721ce1a7ec6a9be1428597057ada6d48c9819a96f39698e7d6d9a079f0bae
     organize:
       share/icons/hicolor/scalable/apps/susi.svg: meta/gui/susi.svg
     override-build: |
