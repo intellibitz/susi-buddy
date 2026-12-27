@@ -17,6 +17,52 @@
 
 </div>
 
+> **Free App, Not Open Source — Open Format, Private Factory:**
+> - **Susi Buddy Free (`$0`)** is free to download and use permanently with zero sign-in and no licence file required. Its 6-OS native runtime and commercial Add-ons (`Buddy+`, `Buddy-Work`, and domain Add-ons — currently held privately in QA testing) are **proprietary commercial software** maintained by **Saradha Automobiles (division IntelliBitz)**. See [`LICENSE`](LICENSE) and [`TRADEMARK.md`](TRADEMARK.md).
+> - **Apache-2.0 Open Ecosystem:** The declarative Automation Recipe format (`susi.user-dsl/v1`, `allow_code_execution: false`), all 12 starter recipes, validators, and package manifests in this repository are **Apache-2.0**.
+> - **Official Mirror Notice:** If you are viewing this repository on **GitLab** (`gitlab.com/intellibitz/susi-buddy`), note that GitLab is an official commit mirror only. Always download signed installers and checksums from **[susi.thevar.cc/downloads](https://susi.thevar.cc/downloads)** or **[GitHub Releases](https://github.com/intellibitz/susi-buddy/releases)**.
+
+---
+
+## Current Versions Across All Platforms
+
+Versions advance per OS as each platform completes signed verification (we ship on a calm milestone cadence rather than cutting empty cross-OS bumps):
+
+<!-- BEGIN_PLATFORM_VERSIONS -->
+| Platform | Channel | Current Version |
+| :--- | :--- | :--- |
+| **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.64` |
+| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.64`) · Microsoft Store `9N15QG4VQV09` (`v3.18.63`) | `v3.18.64` (Store: `v3.18.63`) |
+| **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.64` |
+| **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.64` |
+| **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.58` |
+| **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.58` |
+<!-- END_PLATFORM_VERSIONS -->
+
+Machine-readable manifest: [`releases/latest.json`](releases/latest.json) · live mirror at [`https://susi.thevar.cc/releases/latest.json`](https://susi.thevar.cc/releases/latest.json).
+
+---
+
+## 60-Second Quickstart
+
+1. **Try instantly (zero install):** Open **[susi.thevar.cc/buddy](https://susi.thevar.cc/buddy)** and ask anything — 15 complimentary Starter AI answers + offline notes, reminders, lists, and expense helpers work immediately with zero sign-in.
+2. **Or install natively (`$0`):** Pick your OS in the table below (Windows Store/Scoop/ZIP, Linux APT/DNF/`install.sh`, macOS Homebrew Cask, Android APK/Play).
+3. **Bring your own brain (optional, `$0` or BYOK):** Auto-detect local **Ollama** / LM Studio for unlimited `$0` offline AI, or seal any of **37+ BYOK API keys** locally on your device.
+4. **Add free Apache-2.0 Automation Recipes:** Open **Settings → Marketplace** to install any of the 12 free starter recipes in 1 click, or validate & export your own with **`susi-recipe-kit`** in [`intellibitz/susi-marketplace`](https://github.com/intellibitz/susi-marketplace).
+
+---
+
+## Susi Buddy Free vs. Generic AI Chat Apps
+
+| Capability | Susi Buddy Free (`$0`) | Generic Cloud Chat Apps |
+| :--- | :--- | :--- |
+| **Sign-In & Setup** | Zero sign-in required; works immediately on Web & native apps | Account creation required before first turn |
+| **Data & Privacy** | 99.9% local-first on your device; sealed keys; zero ad tracking | Chats stored in vendor cloud by default |
+| **Model Freedom** | 15 starter answers + unlimited `$0` local Ollama + 37+ BYOK providers | Locked to one vendor's model and subscription |
+| **Memory & Savings** | Auto-categorized Saved Chats, 24h cache & verifiable Smart ROI | Repeated questions re-spend tokens with no ROI meter |
+| **Offline & Regional UI** | Native offline notes/reminders/lists + regional native languages (e.g. Tamil) | Browser-only or cloud-dependent; English-first defaults |
+| **Open Extensibility** | 12 free Apache-2.0 recipes + MCP, Agent Skills (`SKILL.md`) & A2A | Closed prompt stores tied to one platform |
+
 ---
 
 ## Why Susi Buddy?
@@ -117,10 +163,11 @@ Every Automation Recipe below is pure declarative JSON (`susi.user-dsl/v1`, `all
 ## Guides, Privacy & Ecosystem
 
 - **[Quickstart Guide](docs/quickstart.md)** — Install, chat, and import your first Automation Recipe in 60 seconds.
+- **[Public Product Roadmap](ROADMAP.md)** — What is live now and what comes next for Susi Buddy Free (`$0`).
 - **[Local Ollama & BYOK Setup](docs/ollama-and-byok.md)** — Connect unlimited `$0` local models or your own API keys.
 - **[MCP `2025-11-25` Integration](docs/mcp-integration.md)** — Plug Susi Buddy into Claude Desktop, Cursor, VS Code, or Zed.
 - **[Security & Privacy Architecture](docs/security-and-privacy.md)** — 99.9% local-first storage & 256-shard zero-plaintext-PII accounts.
-- **[Susi Marketplace (`intellibitz/susi-marketplace`)](https://github.com/intellibitz/susi-marketplace)** — Public Apache-2.0 Open Plugin & Skill Registry & Community Directory ([live store](https://susi.thevar.cc/marketplace)).
+- **[Susi Marketplace & `susi-recipe-kit` CLI (`intellibitz/susi-marketplace`)](https://github.com/intellibitz/susi-marketplace)** — Public Apache-2.0 Open Plugin & Skill Registry, CLI validator/exporter, and Community Directory ([live store](https://susi.thevar.cc/marketplace)).
 - **[Susi Tools (`intellibitz/susi-tools`)](https://github.com/intellibitz/susi-tools)** — Apache-2.0 development tooling for the Susi AI OS ecosystem.
 
 ## About This Repository

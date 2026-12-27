@@ -6,5 +6,5 @@ cask "susi-buddy" do
   name "Susi Buddy"
   desc "Zero-config personal AI assistant with local memory and pluggable Add-ons"
   homepage "https://susi.thevar.cc"
-  app "susi-agent-vault-#{version}-macos-#{arch}/Susi Wall.app"
+  app "susi-agent-vault-#{version}-macos-#{arch}/Susi Wall.app", target: "Susi Buddy.app"
 end

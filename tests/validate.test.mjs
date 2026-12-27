@@ -113,11 +113,17 @@ test("public release manifest and governance documents are present and well-form
   assert.match(manifest.version, /^[0-9]+\.[0-9]+\.[0-9]+$/);
   assert.match(manifest.signing_key_hex, /^[0-9a-f]{64}$/);
   assert.ok(Array.isArray(manifest.releases) && manifest.releases.length >= 6);
+  assert.ok(
+    manifest.releases.some((rel) => rel.version === manifest.version),
+    `expected at least one target at top-level version ${manifest.version}`,
+  );
 
   for (const rel of manifest.releases) {
-    assert.equal(rel.version, manifest.version);
+    // Platforms release truthfully at their own verified semver (e.g. macOS/iOS may trail Windows/Linux/Android/Web).
+    assert.match(rel.version, /^[0-9]+\.[0-9]+\.[0-9]+$/);
     assert.match(rel.sha256, /^[0-9a-f]{64}$/);
     assert.ok(String(rel.github_url).startsWith("https://"));
+    assert.ok(String(rel.github_url).includes(`/v${rel.version}/`), `github_url must match rel.version ${rel.version}`);
     assert.ok(String(rel.github_sig_url).endsWith(".sig"));
     if (rel.r2_url !== undefined) {
       assert.ok(String(rel.r2_url).startsWith("https://"));
