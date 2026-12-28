@@ -32,11 +32,11 @@ Versions advance per OS as each platform completes signed verification (we ship 
 | Platform | Channel | Current Version |
 | :--- | :--- | :--- |
 | **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.64` |
-| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.64`) · Microsoft Store `9N15QG4VQV09` (`v3.18.63`) | `v3.18.64` (Store: `v3.18.63`) |
+| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.64`) · Microsoft Store `9N15QG4VQV09` | `v3.18.64` (Store may trail by 1 review cycle) |
 | **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.64` |
 | **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.64` |
-| **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.58` |
-| **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.58` |
+| **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.64` |
+| **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.64` |
 <!-- END_PLATFORM_VERSIONS -->
 
 Machine-readable manifest: [`releases/latest.json`](releases/latest.json) · live mirror at [`https://susi.thevar.cc/releases/latest.json`](https://susi.thevar.cc/releases/latest.json).
@@ -89,7 +89,7 @@ Browse the full interactive download center at **[susi.thevar.cc/downloads](http
 | **Linux — Debian / Ubuntu / Mint / Pop!_OS** | `curl -fsSL https://susi.thevar.cc/apt/susi-archive-keyring.gpg \| sudo tee /usr/share/keyrings/susi-archive-keyring.gpg >/dev/null`<br/>`echo "deb [arch=amd64 signed-by=/usr/share/keyrings/susi-archive-keyring.gpg] https://susi.thevar.cc/apt stable main" \| sudo tee /etc/apt/sources.list.d/susi-buddy.list`<br/>`sudo apt-get update && sudo apt-get install -y susi-buddy` | [Signed `.deb` (`amd64`)](https://susi.thevar.cc/v1/foundation/download/linux-deb) |
 | **Linux — Fedora / RHEL / Rocky / Alma / openSUSE** | `sudo curl -fsSL https://susi.thevar.cc/rpm/susi-buddy.repo -o /etc/yum.repos.d/susi-buddy.repo`<br/>`sudo dnf install -y susi-buddy` | [Signed `.rpm` (`x86_64`)](https://susi.thevar.cc/v1/foundation/download/linux-rpm) |
 | **Linux — Arch / Manjaro / EndeavourOS** | [`packaging/arch/PKGBUILD`](packaging/arch/PKGBUILD) (`makepkg -si`) | [`.SRCINFO`](packaging/arch/.SRCINFO) |
-| **Linux — Universal (`glibc 2.34+`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh`<br/>`brew install intellibitz/susi-buddy/susi-buddy` ([`Formula/susi-buddy.rb`](Formula/susi-buddy.rb)) | [Signed `.AppImage`](https://susi.thevar.cc/v1/foundation/download/linux-appimage) · [Signed `.tar.gz`](https://susi.thevar.cc/v1/foundation/download/linux-x86_64) · [Flatpak](packaging/flatpak/cc.thevar.SusiBuddy.yml) · [Snap](packaging/snap/snapcraft.yaml) |
+| **Linux — Universal (`glibc 2.34+`)** | `curl -fsSL https://susi.thevar.cc/install.sh \| sh`<br/>`brew tap intellibitz/susi-buddy https://github.com/intellibitz/susi-buddy && brew install intellibitz/susi-buddy/susi-buddy` ([`Formula/susi-buddy.rb`](Formula/susi-buddy.rb)) | [Signed `.AppImage`](https://susi.thevar.cc/v1/foundation/download/linux-appimage) · [Signed `.tar.gz`](https://susi.thevar.cc/v1/foundation/download/linux-x86_64) · [Flatpak](packaging/flatpak/cc.thevar.SusiBuddy.yml) · [Snap](packaging/snap/snapcraft.yaml) |
 | **macOS (`arm64` / `x86_64`)** | `brew tap intellibitz/susi-buddy https://github.com/intellibitz/susi-buddy`<br/>`brew install --cask susi-buddy` ([`Casks/susi-buddy.rb`](Casks/susi-buddy.rb)) | [Apple Silicon `.zip`](https://susi.thevar.cc/v1/foundation/download/macos-aarch64) · [Intel `.zip`](https://susi.thevar.cc/v1/foundation/download/macos-x86_64) |
 | **Android (`arm64-v8a`)** | **[Google Play (`cc.thevar.susi`)](https://play.google.com/store/apps/details?id=cc.thevar.susi)** | **[Signed 16-KB Direct `.apk`](https://susi.thevar.cc/v1/foundation/download/android-susi-wall)** *(adds opt-in Call & SMS spam shield)* |
 | **iOS (`arm64`)** | Sideload / TestFlight pipeline | **[Signed `ios-arm64.ipa`](https://github.com/intellibitz/susi-buddy/releases)** |

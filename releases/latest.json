@@ -104,36 +104,26 @@
     {
       "target": "macos-aarch64",
       "label": "macOS Apple Silicon (.zip)",
-      "version": "3.18.58",
-      "name": "susi-agent-vault-3.18.58-macos-aarch64.zip",
-      "bytes": 56668805,
-      "sha256": "549245f05982836c171996660baa1b5f00067dc5483377d4a428c2c73953db75",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.58-macos-aarch64.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.58-macos-aarch64.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-macos-aarch64.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-macos-aarch64.zip.sig"
+      "version": "3.18.64",
+      "name": "susi-agent-vault-3.18.64-macos-aarch64.zip",
+      "bytes": 61636858,
+      "sha256": "46e07b8d757b626ad356cf8756de2f6c777239c519e5644c499eb3bc2f4a03b9",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-macos-aarch64.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-macos-aarch64.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-macos-aarch64.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-macos-aarch64.zip.sig"
     },
     {
       "target": "macos-x86_64",
       "label": "macOS Intel (.zip)",
-      "version": "3.18.58",
-      "name": "susi-agent-vault-3.18.58-macos-x86_64.zip",
-      "bytes": 65618917,
-      "sha256": "9ec328fd9bf94bc4920d93bbf0d2bd71dd9252401d53fa24e24e20660ca606b9",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.58-macos-x86_64.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.58-macos-x86_64.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-macos-x86_64.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-macos-x86_64.zip.sig"
-    },
-    {
-      "target": "ios-arm64",
-      "label": "iOS (.ipa)",
-      "version": "3.18.58",
-      "name": "susi-agent-vault-3.18.58-ios-arm64.ipa",
-      "bytes": 44298990,
-      "sha256": "6bf8e052446769ddd3d5bc0668e642dcf91f2bceac2d5cb8dd818c194d53ad51",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-ios-arm64.ipa",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.58/susi-agent-vault-3.18.58-ios-arm64.ipa.sig"
+      "version": "3.18.64",
+      "name": "susi-agent-vault-3.18.64-macos-x86_64.zip",
+      "bytes": 71485930,
+      "sha256": "59875cc2a8050e7052a852e1a4841fff664087f92847ac54accde7080a68a0fe",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-macos-x86_64.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-macos-x86_64.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-macos-x86_64.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-macos-x86_64.zip.sig"
     }
   ]
 }

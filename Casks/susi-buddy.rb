@@ -1,8 +1,8 @@
 cask "susi-buddy" do
-  version "3.18.58"
+  version "3.18.64"
   arch arm: "aarch64", intel: "x86_64"
-  sha256 arm: "549245f05982836c171996660baa1b5f00067dc5483377d4a428c2c73953db75", intel: "9ec328fd9bf94bc4920d93bbf0d2bd71dd9252401d53fa24e24e20660ca606b9"
-  url "https://github.com/intellibitz/susi-buddy/releases/download/v#{version}/susi-agent-vault-#{version}-macos-#{arch}.zip"
+  sha256 arm: "46e07b8d757b626ad356cf8756de2f6c777239c519e5644c499eb3bc2f4a03b9", intel: "59875cc2a8050e7052a852e1a4841fff664087f92847ac54accde7080a68a0fe"
+  url "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-#{version}-macos-#{arch}.zip"
   name "Susi Buddy"
   desc "Zero-config personal AI assistant with local memory and pluggable Add-ons"
   homepage "https://susi.thevar.cc"
