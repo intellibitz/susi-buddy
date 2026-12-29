@@ -1,7 +1,7 @@
 {
   "schema": "susi.public-releases/v1",
   "product": "Susi Buddy Free",
-  "version": "3.18.64",
+  "version": "3.18.65",
   "portal": "https://susi.thevar.cc",
   "signing_key_hex": "7c9062348ba596327e45f7cfbf74307e20671df06aeab3e7fee4ab2a13aee51c",
   "releases": [
@@ -92,14 +92,14 @@
     {
       "target": "web",
       "label": "Web Standalone PWA Archive (.zip)",
-      "version": "3.18.64",
-      "name": "susi-agent-vault-3.18.64-web.zip",
+      "version": "3.18.65",
+      "name": "susi-agent-vault-3.18.65-web.zip",
       "bytes": 1740902,
-      "sha256": "26f1f3b714a27cdc2a3e53ed75f86dac2ad1a145306150692fcb9c8a8cf8328e",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-web.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.64-web.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-web.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.64/susi-agent-vault-3.18.64-web.zip.sig"
+      "sha256": "f4435b2b1b117fd84f2e25bf8bb74648176d355b3c381f7aae695c9e368944a7",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.65-web.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.65-web.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.65/susi-agent-vault-3.18.65-web.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.65/susi-agent-vault-3.18.65-web.zip.sig"
     },
     {
       "target": "macos-aarch64",
