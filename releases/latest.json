@@ -1,7 +1,7 @@
 {
   "schema": "susi.public-releases/v1",
   "product": "Susi Buddy Free",
-  "version": "3.18.67",
+  "version": "3.18.69",
   "portal": "https://susi.thevar.cc",
   "signing_key_hex": "7c9062348ba596327e45f7cfbf74307e20671df06aeab3e7fee4ab2a13aee51c",
   "releases": [
@@ -32,14 +32,14 @@
     {
       "target": "linux-x86_64",
       "label": "Linux x86_64 (Signed .tar.gz)",
-      "version": "3.18.65",
-      "name": "susi-agent-vault-3.18.65-linux-x86_64.tar.gz",
-      "bytes": 29218377,
-      "sha256": "399a5f5167c6e272ea77b66535e3943c7108acb48760217a36f7933bcc15fe57",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.65-linux-x86_64.tar.gz",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.65-linux-x86_64.tar.gz.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.65/susi-agent-vault-3.18.65-linux-x86_64.tar.gz",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.65/susi-agent-vault-3.18.65-linux-x86_64.tar.gz.sig"
+      "version": "3.18.69",
+      "name": "susi-agent-vault-3.18.69-linux-x86_64.tar.gz",
+      "bytes": 30166643,
+      "sha256": "c5766d96cf39c2e78017098638d9aea854ec5c9b4528dad666132f72c703e1bc",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.69-linux-x86_64.tar.gz",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.69-linux-x86_64.tar.gz.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-agent-vault-3.18.69-linux-x86_64.tar.gz",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-agent-vault-3.18.69-linux-x86_64.tar.gz.sig"
     },
     {
       "target": "linux-deb",
