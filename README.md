@@ -32,7 +32,7 @@ Versions advance per OS as each platform completes signed verification (we ship 
 | Platform | Channel | Current Version |
 | :--- | :--- | :--- |
 | **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.70` |
-| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.69`) · Microsoft Store `9N15QG4VQV09` | `v3.18.69` (Store may trail by 1 review cycle) |
+| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.70`) · Microsoft Store `9N15QG4VQV09` | `v3.18.70` (Store may trail by 1 review cycle) |
 | **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.70` |
 | **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.70` |
 | **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.70` |

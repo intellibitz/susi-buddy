@@ -8,26 +8,26 @@
     {
       "target": "windows-msix",
       "label": "Windows Store Package (.msix)",
-      "version": "3.18.69",
-      "name": "susi-wall-3.18.69-windows-x86_64.msix",
-      "bytes": 66799779,
-      "sha256": "a32e757ca7cb8ec912cae38f4d188738e0e15175daac476e9da610e8a4bd7683",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.69-windows-x86_64.msix",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.69-windows-x86_64.msix.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-wall-3.18.69-windows-x86_64.msix",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-wall-3.18.69-windows-x86_64.msix.sig"
+      "version": "3.18.70",
+      "name": "susi-wall-3.18.70-windows-x86_64.msix",
+      "bytes": 66812579,
+      "sha256": "d48c5b9485098460054e61bf83b27ccae2122c0971d6dab3859d6a5fa3c58c9e",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.70-windows-x86_64.msix",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-wall-3.18.70-windows-x86_64.msix.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.70/susi-wall-3.18.70-windows-x86_64.msix",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.70/susi-wall-3.18.70-windows-x86_64.msix.sig"
     },
     {
       "target": "windows-x86_64",
       "label": "Windows Portable (.zip)",
-      "version": "3.18.69",
-      "name": "susi-agent-vault-3.18.69-windows-x86_64.zip",
-      "bytes": 66932259,
-      "sha256": "1ed7d734b5a7647642de5b8c1573860634277b7ee5c92c42e24845cbe5f025b4",
-      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.69-windows-x86_64.zip",
-      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.69-windows-x86_64.zip.sig",
-      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-agent-vault-3.18.69-windows-x86_64.zip",
-      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.69/susi-agent-vault-3.18.69-windows-x86_64.zip.sig"
+      "version": "3.18.70",
+      "name": "susi-agent-vault-3.18.70-windows-x86_64.zip",
+      "bytes": 66945059,
+      "sha256": "2d527fdea8814aabe89c5417463ef38e854a0e6c84bdeb1f40bbf51ff4b9468e",
+      "r2_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.70-windows-x86_64.zip",
+      "r2_sig_url": "https://susi.thevar.cc/v1/foundation/download/susi-agent-vault-3.18.70-windows-x86_64.zip.sig",
+      "github_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.70/susi-agent-vault-3.18.70-windows-x86_64.zip",
+      "github_sig_url": "https://github.com/intellibitz/susi-buddy/releases/download/v3.18.70/susi-agent-vault-3.18.70-windows-x86_64.zip.sig"
     },
     {
       "target": "linux-x86_64",
