@@ -8,7 +8,7 @@
   <a href="https://susi.thevar.cc/downloads"><img src="https://img.shields.io/badge/All%20Downloads-6%20OSes%20%2B%20Linux-245b96?style=for-the-badge" alt="All Downloads" /></a>
   <a href="https://susi.thevar.cc/marketplace"><img src="https://img.shields.io/badge/Browse-Susi%20Marketplace%20($0)-e4572e?style=for-the-badge" alt="Susi Marketplace" /></a>
   <a href="https://apps.microsoft.com/detail/9N15QG4VQV09"><img src="https://img.shields.io/badge/Windows-Microsoft%20Store-0078D6?style=for-the-badge" alt="Microsoft Store" /></a>
-  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.69-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
+  <a href="https://github.com/intellibitz/susi-buddy/releases"><img src="https://img.shields.io/badge/Signed%20Releases-v3.18.70-1f6feb?style=for-the-badge" alt="Signed Releases" /></a>
 </p>
 
 <div align="center">
@@ -31,12 +31,12 @@ Versions advance per OS as each platform completes signed verification (we ship 
 <!-- BEGIN_PLATFORM_VERSIONS -->
 | Platform | Channel | Current Version |
 | :--- | :--- | :--- |
-| **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.68` |
+| **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.70` |
 | **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.69`) · Microsoft Store `9N15QG4VQV09` | `v3.18.69` (Store may trail by 1 review cycle) |
-| **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.69` |
-| **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.68` |
-| **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.69` |
-| **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.69` |
+| **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.70` |
+| **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.70` |
+| **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.70` |
+| **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.70` |
 <!-- END_PLATFORM_VERSIONS -->
 
 Machine-readable manifest: [`releases/latest.json`](releases/latest.json) · live mirror at [`https://susi.thevar.cc/releases/latest.json`](https://susi.thevar.cc/releases/latest.json).
