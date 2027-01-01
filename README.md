@@ -31,10 +31,10 @@ Versions advance per OS as each platform completes signed verification (we ship 
 <!-- BEGIN_PLATFORM_VERSIONS -->
 | Platform | Channel | Current Version |
 | :--- | :--- | :--- |
-| **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.67` |
-| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.67`) · Microsoft Store `9N15QG4VQV09` | `v3.18.67` (Store may trail by 1 review cycle) |
+| **Web PWA** | [`susi.thevar.cc/buddy`](https://susi.thevar.cc/buddy) | `v3.18.69` |
+| **Windows (`x86_64`)** | Direct `.zip` / `.msix` / Scoop (`v3.18.69`) · Microsoft Store `9N15QG4VQV09` | `v3.18.69` (Store may trail by 1 review cycle) |
 | **Linux (`x86_64`)** | APT `.deb`, DNF `.rpm`, `AppImage`, `.tar.gz`, Homebrew, Arch | `v3.18.69` |
-| **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.67` |
+| **Android (`arm64-v8a`)** | Direct 16-KB `.apk` & Google Play (`cc.thevar.susi`) | `v3.18.69` |
 | **macOS (`arm64` / `x86_64`)** | Direct `.zip` & Homebrew Cask (`Susi Buddy.app`) | `v3.18.64` |
 | **iOS (`arm64`)** | Signed `.ipa` (use Web PWA until App Store submission completes) | `v3.18.64` |
 <!-- END_PLATFORM_VERSIONS -->
